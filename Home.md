@@ -12,7 +12,7 @@ Information.
 
 Information.
 
-### Sonar-Plugin Development
+## SonarPlugin Development
 
 Information.
 

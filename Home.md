@@ -70,6 +70,16 @@ It is a model-driven open source framework for the integration of development to
 * Core services: Distributed OSGi, SVN, EMF
 * ...
 
+### Adapters for tools
+
+* [Doors](http://www.modelbus.org/modelbus/index.php/tooladaptersmenu/modelling-tools/doors)
+* [Eclipse Papyrus](http://www.modelbus.org/modelbus/index.php/tooladaptersmenu/modelling-tools/eclipse-papyrus)
+* [Enterprise Architect](http://www.modelbus.org/modelbus/index.php/tooladaptersmenu/modelling-tools/enterprise-architect)
+* [Eclipse TeamProvider](http://www.modelbus.org/modelbus/index.php/tooladaptersmenu/modelling-tools/modelbus-teamprovider)
+* [Office](http://www.modelbus.org/modelbus/index.php/tooladaptersmenu/modelling-tools/office)
+* [Rational Software Architect] (http://www.modelbus.org/modelbus/index.php/tooladaptersmenu/modelling-tools/rational-software-architect)
+* [Rhapsody] (http://www.modelbus.org/modelbus/index.php/tooladaptersmenu/modelling-tools/rhapsody)
+* [Simulink](http://www.modelbus.org/modelbus/index.php/tooladaptersmenu/modelling-tools/simulink)
 
 ## Sonar
 

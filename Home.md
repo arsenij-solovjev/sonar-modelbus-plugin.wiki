@@ -81,6 +81,18 @@ It is a model-driven open source framework for the integration of development to
 * [Rhapsody] (http://www.modelbus.org/modelbus/index.php/tooladaptersmenu/modelling-tools/rhapsody)
 * [Simulink](http://www.modelbus.org/modelbus/index.php/tooladaptersmenu/modelling-tools/simulink)
 
+### User Guide
+The [official user guide for ModelBus](http://www.modelbus.org/modelbus/downloads/current/ModelBus_UserGuide_097_v1.9.7.pdf) contains
+* everything about ModelBus (features, architecture, ...)
+* installation guide
+* set-up of protocols (HTTP, HTTPS)
+* set-up of ModelBus client in Eclipse
+* access to the ModelBus repository
+* team synchronization
+* core services
+* orchestration
+* examples
+
 ## Sonar
 
 Information.

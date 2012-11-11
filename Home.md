@@ -57,6 +57,14 @@ It is a model-driven open source framework for the integration of development to
 * solution: versioning of (complex) models and model fragments in the _model repository_
 * core service _notification_: notification system, which informs about changes to a model
 
+**Distributed and heterogeneous**
+* normally, if a tool is updated, different artefacts may be non-compatible together
+* this may happen frequently in larger development teams
+* but this would be crucial, espepcially for model operations tools (for example tools, which transform models)
+* solution: via the adapters, models from the tools are translated into a ModelBus known format
+* distribution of models is therefore realized
+* data models stay consistent, even when tools are updated
+
 ## Sonar
 
 Information.

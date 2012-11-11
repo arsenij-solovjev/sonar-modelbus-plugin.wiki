@@ -20,7 +20,7 @@ Imagine, you are in a software developement process. You and your team partners 
 ### What is ModelBus?
 It is a model-driven open source framework for the integration of development tools during a [MDE](http://en.wikipedia.org/wiki/Model-driven_engineering) process. It keeps the artefacts of the development process consistent. It offers a communication between tools with the help of adapters: the tools are connected to the bus via adapters and can offer their services to other tools connected to the bus. 
 
-### Goal and Features
+### Goals
 * Data Integration: Tools can share (data) models
 * Control Integration: Tools connected to the bus can use the service of other connected tools
 * Process Integration: Several tools are used together in the development and are highly supported
@@ -39,6 +39,13 @@ It is a model-driven open source framework for the integration of development to
 
 ![ModelBus orchestration](http://www.modelbus.org/modelbus/images/stories/mbconcept.png)
 ![ModelBus architecture](http://www.modelbus.org/modelbus/images/stories/mbarchitecture.png)
+
+### Features
+**Automation of development tasks**
+* define tasks as modeling services
+* orchestrate defined tasks with other modelling services
+* orchestrations can be run automatically (by user or other orchestrations)
+
 
 ## Sonar
 

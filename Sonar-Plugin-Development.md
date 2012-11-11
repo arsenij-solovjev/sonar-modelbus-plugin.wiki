@@ -33,4 +33,5 @@ This plugin extensions must be declared in a Java class, that extends org.sonar.
 
 There are also more advanced parameters like Maven descriptors, etc. possible. The full list of advanced parameters can be found [here](http://docs.codehaus.org/display/SONAR/sonar-packaging-maven-plugin).
 
-There is also a list of extension points, which already are defined be the Sonar plugin system. There is a list of all known sub-interfaces and implementing classes of [org.sonar.api.Extension](http://docs.sonarsource.org/latest/apidocs/index.html?org/sonar/api/Extension.html).
+There is a list of all known sub-interfaces and implementing classes of [org.sonar.api.Extension](http://docs.sonarsource.org/latest/apidocs/index.html?org/sonar/api/Extension.html). The most important and well known extension points are listed [here](http://docs.codehaus.org/display/SONAR/Coding+a+Plugin#CodingaPlugin-ExtensionPoints).
+

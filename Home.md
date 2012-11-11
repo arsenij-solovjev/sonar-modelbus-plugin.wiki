@@ -46,6 +46,9 @@ It is a model-driven open source framework for the integration of development to
 * orchestrate defined tasks with other modelling services
 * orchestrations can be run automatically (by user or other orchestrations)
 
+**Inbuilt and transparent model management**
+* problem: development produces artefacts and developer don't want to care about where they came from and how they have to be imported
+* artefacts are acceessed to the rigth model by each connected tool on the ModelBus bus
 
 ## Sonar
 

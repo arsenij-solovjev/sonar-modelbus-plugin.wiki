@@ -35,3 +35,13 @@ There are also more advanced parameters like Maven descriptors, etc. possible. T
 
 There is a list of all known sub-interfaces and implementing classes of [org.sonar.api.Extension](http://docs.sonarsource.org/latest/apidocs/index.html?org/sonar/api/Extension.html). The most important and well known extension points are listed [here](http://docs.codehaus.org/display/SONAR/Coding+a+Plugin#CodingaPlugin-ExtensionPoints).
 
+### Sensors and Decorators
+Two extension enable methods to save measures: sensors and decorators. In plugin development it is often a problem to decide which one to use.
+
+#### Sensor
+A Sensor is invoked once during the analysis of a project. The sensor can invoke a maven plugin, parse a flat file, connect to a web server... For example the Cobertura Sensor invokes the Codehaus Cobertura MOJO. Then the generated XML file is parsed and used to save the first-level of measures on resources (project, package or class).
+A sensor has can access and save measures on the whole tree of resources. Sensor are generally used to add measure at the lowest level of the resource tree.
+
+#### Decorator
+Decorators are triggered once all sensors have completed. Their decorate method is called on every resource of a certain level bottom up. Decorators can load (SELECT) and save (INSERT) measures. The call is contextual, i.e it is only possible to access the resource and its children.
+Decorators are generally used either to consolidate at higher levels measures that have been added by Sensors at the lowest level.

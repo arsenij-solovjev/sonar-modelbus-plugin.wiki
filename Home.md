@@ -37,6 +37,8 @@ It is a model-driven open source framework for the integration of development to
 * if a tool is connected, it is handled as a service for other tools
 * [orchestration](http://www2.htw-dresden.de/~fegis/DA/DA_JAEGER_WEIDENHAGEN_2008/index.html): a lot of tools (with their service) and automation are connected together to a complex system
 
+![ModelBus orchestration](http://www.modelbus.org/modelbus/images/stories/mbconcept.png)
+![ModelBus architecture](http://www.modelbus.org/modelbus/images/stories/mbarchitecture.png)
 
 ## Sonar
 

@@ -65,6 +65,12 @@ It is a model-driven open source framework for the integration of development to
 * distribution of models is therefore realized
 * data models stay consistent, even when tools are updated
 
+**Built on industry standards**
+* Transportation: HTTP, HTTPS, XMPP, CXF, JMS, SOAP
+* Core services: Distributed OSGi, SVN, EMF
+* ...
+
+
 ## Sonar
 
 Information.

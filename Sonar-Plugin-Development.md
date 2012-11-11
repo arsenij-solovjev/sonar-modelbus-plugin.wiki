@@ -11,3 +11,22 @@ The plugin can be built and deployed by executing in the plugin root directory, 
 Thereafter a JAR file is generated in the /target directory. After copying this JAR to the /extensions/plugin directory of Sonar, the server has to be restarded. There you go, you packaged your own Sonar plugin.
 
 ### Creating an own plugin
+A Sonar plugin is a set of Java objects, which implement extension points, which are interfaces or abstract classes to model an aspect of the system and define contracts of what needs to be implemented. Such extensions could be pages in the web application or sensors generating measures.
+
+This plugin extensions must be declared in a Java class, that extends org.sonar.api.Plugin. This class must then be declared in the pom with the property <pluginClass>:
+
+    <artifactId>sonar-foo-plugin</artifactId>
+    <packaging>sonar-plugin</packaging>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.sonar</groupId>
+                <artifactId>sonar-packaging-maven-plugin</artifactId>
+                <version>1.1</version>
+                <extensions>true</extensions>
+                <configuration>
+                    <pluginClass>com.mycompany.sonar.MyPlugin</pluginClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>

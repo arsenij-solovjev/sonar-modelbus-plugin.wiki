@@ -50,6 +50,13 @@ It is a model-driven open source framework for the integration of development to
 * problem: development produces artefacts and developer don't want to care about where they came from and how they have to be imported
 * artefacts are acceessed to the rigth model by each connected tool on the ModelBus bus
 
+**Support of large and complex models**
+* models often have complex structure
+* model A imports parts if model B and B references package C and ...
+* thus, a lof ot developers work on the models concurrently
+* solution: versioning of (complex) models and model fragments in the _model repository_
+* core service _notification_: notification system, which informs about changes to a model
+
 ## Sonar
 
 Information.

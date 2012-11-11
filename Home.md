@@ -14,7 +14,19 @@ Welcome to the sonar-modelbus-plugin wiki!
 
 ## Modelbus
 
-Information.
+### Scenario
+Imagine, you are in a software developement process. You and your team partners use different developement tools and a lot of artefacts are produced by different team members. In such a case, the artefacts may be inconsitent and a developer needs to make updates and changes by hand to keep them consistent. A tool which would automate this process and do more, is ModelBus.
+
+### What is ModelBus
+It is a model-driven open source framework for the integration of development tools during a [MDE](http://en.wikipedia.org/wiki/Model-driven_engineering) process. It keeps the artefacts of the development process consistent. It offers a communication between tools with the help of adapters: the tools are connected to the bus via adapters and can offer their services to other tools connected to the bus. 
+
+### Goal and Features of ModelBus
+* Tools can share (data) models (**Data Integration**)
+* Tools connected to the bus can use the service of other connected tools (**Control Integration**)
+* Several tools are used together in the development and are highly supported (**Process Integration**)
+* Support of distributed [MDE](http://en.wikipedia.org/wiki/Model-driven_engineering) development
+* Based on SOA
+
 
 ## Sonar
 

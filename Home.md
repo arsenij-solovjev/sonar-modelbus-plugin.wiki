@@ -93,6 +93,10 @@ The [official user guide for ModelBus](http://www.modelbus.org/modelbus/download
 * orchestration
 * examples
 
+There is also a [FAQ page](http://www.modelbus.org/modelbus/index.php/documentation/faqmenu) and screencasts can be seen [here](http://www.modelbus.org/modelbus/index.php/documentation/screencastmenu) (see also the [YouTube channel of ModelBus](http://www.youtube.com/user/ModelBusOrg)).
+
+ModelBus can be downloaded [here](http://www.modelbus.org/modelbus/index.php/downloads).
+
 ## Sonar
 
 Information.

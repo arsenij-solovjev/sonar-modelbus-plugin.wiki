@@ -30,3 +30,5 @@ This plugin extensions must be declared in a Java class, that extends org.sonar.
             </plugin>
         </plugins>
     </build>
+
+There are also more advanced parameters like Maven descriptors, etc. possible. The full lift of advanced parameters can be found [here](http://docs.codehaus.org/display/SONAR/sonar-packaging-maven-plugin).

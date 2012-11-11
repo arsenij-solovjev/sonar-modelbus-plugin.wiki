@@ -42,7 +42,5 @@ Two extension enable methods to save measures: sensors and decorators. In plugin
 A sensor is invoked once during the analysis of the project. The sensor then can invoke a maven plugin, parse flat files or connect to web servers. The generated XML file is parsed and used to save the first-level of measures on resources (project, package or class). The sensor can access and save measures on the whole tree of resources. They generally are used to add measures at the lowest level of the resource tree.
 
 #### Decorator
-Decorators are used when all sensors have completed their work. The decorate method is called on every resource of a certain level bottom up.
+Decorators are used when all sensors have completed their work. The decorate method is called on every resource of a certain level bottom up. Decorators load (SELECT) and save (INSERT) measures. Because of contextual calls it is only possible to access the resource and its children. So decorators are generally used  to consolidate measured at higher levels that have been added by sensors at lower levels.
 
-Decorators can load (SELECT) and save (INSERT) measures. The call is contextual, i.e it is only possible to access the resource and its children.
-Decorators are generally used either to consolidate at higher levels measures that have been added by Sensors at the lowest level.

@@ -30,9 +30,7 @@ Worth seeing, brief presentations about usability and features of Metrino:
 
 
 ## Problems
-* The installation of the current version of Metrino is not possible due to malformed dependencies. Unfortunately a recursively installing of the required dependencies does not help, since they need other dependencies by themselves, resulting in an infeasible search-and-install marathon.
-
-![installation problems - screenshot](http://al3x.userpage.fu-berlin.de/fixed/github/swp-modelbus/installation-problems.png)
+* The installation of the current version of Metrino is not possible due to malformed dependencies. Unfortunately a recursively installing of the required dependencies does not help, since they need other dependencies by themselves, resulting in an infeasible search-and-install marathon. [_Screenshot_](http://al3x.userpage.fu-berlin.de/fixed/github/swp-modelbus/installation-problems.png)
 
 
 ## Screenshots

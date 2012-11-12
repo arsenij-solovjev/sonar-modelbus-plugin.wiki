@@ -1,4 +1,3 @@
-## SonarPlugin Development
 ### Building and Packaging
 To create a plugin for Sonar, at least Java 5 is needed. Maven is also required to compile and package the plugin. The [documentation](http://docs.codehaus.org/display/SONAR/User+Guide) of Sonar  says, that a recommanded way is to duplicate one of the example plugins, which can be found in the /plugins directory of the github repository: [https://github.com/SonarSource/sonar-examples](https://github.com/SonarSource/sonar-examples)
 
@@ -43,4 +42,3 @@ A sensor is invoked once during the analysis of the project. The sensor then can
 
 #### Decorator
 Decorators are used when all sensors have completed their work. The decorate method is called on every resource of a certain level bottom up. Decorators load (SELECT) and save (INSERT) measures. Because of contextual calls it is only possible to access the resource and its children. So decorators are generally used  to consolidate measured at higher levels that have been added by sensors at lower levels.
-

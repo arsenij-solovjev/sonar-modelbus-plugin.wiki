@@ -17,5 +17,5 @@ Blabla.
 
 1. [Modelbus](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Modelbus)
 2. [Sonar](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Sonar)
-3. [Sonar Plugin Development](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/SonarPluginDevelopment)
+3. [Sonar Plugin Development](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Sonar-Plugin-Development)
 4. [Metrino](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Metrino)

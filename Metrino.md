@@ -18,7 +18,6 @@
 ## Four phases
 ![four-phases](http://al3x.userpage.fu-berlin.de/fixed/github/swp-modelbus/four-phases.png)
 
-
 ## More
 * Slides of the presentation given at the OCL Workshop in Denver: [Generation of Formal Model Metrics for MOF based Domain Specific Models](http://www.modelbus.org/modelbus/images/stories/docs/metrino_oclworkshop.pdf) (Marcus Engelhardt, Christian Hein, Tom Ritter, Michael Wagner)
 * Christian Hein, Marcus Engelhardt, Tom Ritter and Michael Wagner: [Generation of Formal Model Metrics for MOF based Domain Specific Languages](http://www.modelbus.org/modelbus/images/stories/docs/metrino_ocl09.pdf), OCL 2009 Workshop at ACM/IEEE Models 09 Conference, USA, September 5th 2009
@@ -28,10 +27,8 @@ Worth seeing, brief presentations about usability and features of Metrino:
 * [Short screencast showing the usage of Metrino for UML Models](http://www.modelbus.org/metrino/metrino_short/Metrino-1024x768.htm) - The screen cast shows the evaluation of "hand coded" measures on a UML Model representing the results as tables and KIVIAT graphs
 * [Screencast of a Metrino Validation](http://www.modelbus.org/metrino/metrino_validator/metrinoValidatorDemo_v3.htm) - The screen cast shows the generation and evaluation measures on for a DSL based model and the integration into validation framework.
 
-
 ## Problems
 * The installation of the current version of Metrino is not possible due to malformed dependencies. Unfortunately a recursively installing of the required dependencies does not help, since they need other dependencies by themselves, resulting in an infeasible search-and-install marathon. [_Screenshot_](http://al3x.userpage.fu-berlin.de/fixed/github/swp-modelbus/installation-problems.png)
-
 
 ## Screenshots
 These are only a subset of interesting screenshots taken from the screencasts above:

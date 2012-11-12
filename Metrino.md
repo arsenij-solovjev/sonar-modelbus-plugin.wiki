@@ -29,6 +29,12 @@ Worth seeing, brief presentations about usability and features of Metrino:
 * [Screencast of a Metrino Validation](http://www.modelbus.org/metrino/metrino_validator/metrinoValidatorDemo_v3.htm) - The screen cast shows the generation and evaluation measures on for a DSL based model and the integration into validation framework.
 
 
+## Problems
+* The installation of the current version of Metrino is not possible due to malformed dependencies. Unfortunately a recursively installing of the required dependencies does not help, since they need other dependencies by themselves, resulting in an infeasible search-and-install marathon.
+
+![installation problems - screenshot](http://al3x.userpage.fu-berlin.de/fixed/github/swp-modelbus/installation-problems.png)
+
+
 ## Screenshots
 These are only a subset of interesting screenshots taken from the screencasts above:
 

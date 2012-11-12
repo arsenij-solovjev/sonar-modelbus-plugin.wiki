@@ -10,6 +10,3 @@ Covering new languages, adding rules engines, computing advanced metrics can be 
 Primary supported language is Java. Other languages are supported with extensions. Several open source and commercial extensions can cover the following languages: C, C#, PHP, Flex, Groovy, JavaScript, Python, PL/SQL, COBOL and Visual Basic 6.
 
 It integrates with Maven, Ant and continuous integration tools (Atlassian Bamboo, Jenkins, Hudson).
-
-TODO
-* It is possible to set rules.

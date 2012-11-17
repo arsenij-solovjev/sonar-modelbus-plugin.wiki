@@ -1,1 +1,1 @@
-On this page, 
+On this page, the requirements for our projects are hold. For each new upcoming requirement, we create a new table or update the requirement in the corresponding table.

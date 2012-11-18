@@ -15,7 +15,7 @@ Our team consists of five computer science MSc students who are motivated to fin
 * Damla Durmaz ([dildik](https://github.com/dildik))
 * Ferhat Beyaz ([fb13](https://github.com/fb13))
 * Markus Rudolph ([Lotes](https://github.com/Lotes))
-* Sebastian Barthel
+* Sebastian Barthel ([akrillo89](https://github.com/akrillo89))
 
 ### The product customer
 

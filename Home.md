@@ -1,7 +1,20 @@
 ## Introduction
 
-The sonar-modelbus-plugin allows to run sonar metrics analysis on ModelBusRepositories, as well as
-to calculate metrics for models
+###  Motivation
+
+Software development processes are usually divided into different phases. Examples are the requirement analysis, the design phase or the testing phase. Different process models like the waterfall model, or the V-model discribes this process. A special form of software developement is model driven software developement. In all phases models are in main focus of attention. It’s an important way to deal with complexity of huge systems. 
+In order to achieve a seamless integration between tools and the work of the developement team it’s important to decide, how information can be stored and reused in a transparent way. One possible approach is ModelBus. 
+We come together as a team to expand ModelBus.
+
+### Our Team
+
+Our team consists of five computer science MSc students who are motivated to find a stable solution for the given task.
+
+### The Task
+
+Our target is to expand SONAR to cooperate with ModelBus. 
+Sonar is an open source software quality platform. Sonar uses various static code analysis tools such as Checkstyle, PMD,FindBugs to extract software metrics, which then can be used to improve software quality. 
+It should be possible to cooperate with the ModelBus repository. Another point is to add a lot of different metrics from different sources that work on different models.
 
 ## Requirements
 

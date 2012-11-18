@@ -1,6 +1,7 @@
 ## Introduction
 
-Blabla.
+The sonar-modelbus-plugin allows to run sonar metrics analysis on ModelBusRepositories, as well as
+to calculate metrics for models
 
 ## Requirements
 

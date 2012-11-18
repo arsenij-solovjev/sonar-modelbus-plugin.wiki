@@ -11,7 +11,7 @@ We come together as a team to expand ModelBus.
 Our team consists of five computer science MSc students who are motivated to find a stable solution for the given task.
 
 * Alexander Dümont
-* Arsenij Solovjev
+* Arsenij Solovjev ([arsenij-solovjev](https://github.com/arsenij-solovjev))
 * Damla Durmaz
 * Ferhat Beyaz
 * Markus Rudolph
@@ -22,7 +22,7 @@ Our team consists of five computer science MSc students who are motivated to fin
 
 Our goal is to expand SONAR to cooperate with ModelBus. 
 Sonar is an open source software quality platform. Sonar uses various static code analysis tools such as Checkstyle, PMD,FindBugs to extract software metrics, which then can be used to improve software quality. 
-It should be possible to cooperate with the ModelBus repository. Another goal is to be able to use ModelBus's Metrion to calculate metrics on models, and eventually provide new metrics.
+It should be possible to cooperate with the ModelBus repository. Another goal is to be able to use ModelBus's Metrino to calculate metrics on models, and eventually provide new metrics.
 
 ## Requirements
 

@@ -32,3 +32,14 @@ On this page, the requirements for our projects are hold. For each new upcoming 
 * **Fit Criterion**:	The sonar plugin is able to connect to the ModelBus repository via a command. It can fetch the sourcecode for a random project to test, if the connection is established. The sonar plugin can terminate the connection to the respository for a given command.
 
 ***
+
+* **Requirement Number**: 3
+* **Requirement**: Transfer as many as possible metrics from Metrino to Sonar
+* **Description**: The sonar plugin can already fetch model code from the repository. The models are read by Metrino and analyzed by Metrino with OO metrics. The results of the analysis are fetched from metrino by the sonar plugin and visualized on the web interface. Metrino offers a lot of metrics and it should be possible to offer as many metrics from metrino as possible.
+* **Type**: functional, partly non-functional
+* **Dependencies**:	#4
+* **Priority**: high
+* **State**: open
+* **Fit Criterion**:	The sonar plugin sends a model to Metrino with the information which OO metric shall be applied. Metrino returns the results. The results are vizualized. The plugin offers to select at least 10 OO metrics of Metrino to apply to the sent model code.
+
+***

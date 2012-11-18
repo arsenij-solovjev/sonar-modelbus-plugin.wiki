@@ -34,6 +34,7 @@ It should be possible to cooperate with the ModelBus repository. Another goal is
 6. Analyse sourcecodes
 7. Plugin must work as efficient as possible
 
+See [Requirements](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Requirements) for a detailled description of them.
 
 ## Overview
 

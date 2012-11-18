@@ -43,3 +43,14 @@ On this page, the requirements for our projects are hold. For each new upcoming 
 * **Fit Criterion**:	The sonar plugin sends a model to Metrino with the information which OO metric shall be applied. Metrino returns the results. The results are vizualized. The plugin offers to select at least 10 OO metrics of Metrino to apply to the sent model code.
 
 ***
+
+* **Requirement Number**: 4
+* **Requirement**: Select the model
+* **Description**: The sonar plugin can fetch model code from the repository and transform the model into a format which can be read by model metric analyzing tools, like Metrino. 
+* **Type**: functional
+* **Dependencies**:	#3
+* **Priority**: high
+* **State**: open
+* **Fit Criterion**:	The plugin fetched a model. It transforms the model into the format of Metrino. For a test case, the transformed model shall be saved in a file and read successfully by Metrino. 
+
+***

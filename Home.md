@@ -10,7 +10,7 @@ We come together as a team to expand ModelBus.
 
 Our team consists of five computer science MSc students who are motivated to find a stable solution for the given task.
 
-* Alexander Dümont
+* Alexander Dümont ([a-d](https://github.com/a-d))
 * Arsenij Solovjev ([arsenij-solovjev](https://github.com/arsenij-solovjev))
 * Damla Durmaz ([dildik](https://github.com/dildik))
 * Ferhat Beyaz ([fb13](https://github.com/fb13))

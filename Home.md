@@ -17,6 +17,9 @@ Our team consists of five computer science MSc students who are motivated to fin
 * Markus Rudolph
 * Sebastian Barthel
 
+### The product customer
+
+[Frauenhofer and the Wikipage of the project](https://extsvnsrv.fokus.fraunhofer.de/cc/motion/fu-mde-ws12-13/wiki/WikiStart)
 
 ### The Task
 

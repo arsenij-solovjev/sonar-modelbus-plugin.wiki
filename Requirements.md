@@ -54,3 +54,14 @@ On this page, the requirements for our projects are hold. For each new upcoming 
 * **Fit Criterion**:	The plugin fetched a model. It transforms the model into the format of Metrino. For a test case, the transformed model shall be saved in a file and read successfully by Metrino. 
 
 ***
+
+* **Requirement Number**: 5
+* **Requirement**: Traverse the directory tree
+* **Description**: In the directory tree of sonar plugin, a lot of sourcecode and model code projects are placed. The plugin should be able to analyze all codes from the repository.
+* **Type**: functional
+* **Dependencies**:	#5
+* **Priority**: high
+* **State**: open
+* **Fit Criterion**:	The plugin fetched the whole project tree of the repository. It loads each project into its own directory tree. It traverses the whole directory tree. For each project in its directory tree, it analyzes the code and visualizes it on the web interface.
+
+***

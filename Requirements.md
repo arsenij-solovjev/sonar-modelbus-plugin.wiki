@@ -65,3 +65,14 @@ On this page, the requirements for our projects are hold. For each new upcoming 
 * **Fit Criterion**:	The plugin fetched the whole project tree of the repository. It loads each project into its own directory tree. It traverses the whole directory tree. For each project in its directory tree, it analyzes the code and visualizes it on the web interface.
 
 ***
+
+* **Requirement Number**: 6
+* **Requirement**: Analyse sourcecodes
+* **Description**: The sonar plugin can apply a set of metrics to the fetched sourcecode. The results are visualized with graphs or statistics and can be get via the web interface.
+* **Type**: functional
+* **Dependencies**:	#2
+* **Priority**: high
+* **State**: open
+* **Fit Criterion**:	The plugin fetches normale program source code from the repository. It applies a couple of metrics, which can be chosen from the application interface. 
+
+***

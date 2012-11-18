@@ -76,3 +76,14 @@ On this page, the requirements for our projects are hold. For each new upcoming 
 * **Fit Criterion**:	The plugin fetches normale program source code from the repository. It applies a couple of metrics, which can be chosen from the application interface. 
 
 ***
+
+* **Requirement Number**: 7
+* **Requirement**: Plugin must work as efficient as possible
+* **Description**: Plugin must traverse the directory tree fastly. The connection to the ModelBus must provide security standards, but it should not be slow. The results of the analysis should be offerred via the web interface as fast as possible.
+* **Type**: non-functional
+* **Dependencies**:	#6
+* **Priority**: middle
+* **State**: open
+* **Fit Criterion**:	Because of the difficulty of the decision, if it works properly fast, a usability test with the customer must be done, who can tell in a better way, if the product works fast or not.
+
+***

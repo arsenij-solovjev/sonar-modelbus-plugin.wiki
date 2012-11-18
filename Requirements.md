@@ -14,10 +14,21 @@ On this page, the requirements for our projects are hold. For each new upcoming 
 * **Requirement Number**: 1
 * **Requirement**: Create a plugin for sonar
 * **Description**: Each sonar plugin has a specific architecture. The created sonar plugin must hold the specifications for a sonar plugin. Additionally, it must be run on a server and offers a WSDL interface.
+* **Type**: functional
 * **Dependencies**:	-:- (should be done first)
 * **Priority**: high
 * **State**: open
 * **Fit Criterion**:	The plugin can be build and runs on a chosen server. A client connects to the server and understands the WSDL interface. The client receives a message from the WSDL interface. 
 
+***
+
+* **Requirement Number**: 2
+* **Requirement**: Comprehend and cooperate with ModelBus repository
+* **Description**: ModelBus has an own repository, where it stores artefacts of the tools, which are connected to the ModelBus via adapters. It must be understand, how ModelBus connects to the repository and how an external tool (like a sonar plugin) can do this. 
+* **Type**: functional
+* **Dependencies**:	#1
+* **Priority**: high
+* **State**: open
+* **Fit Criterion**:	The sonar plugin is able to connect to the ModelBus repository via a command. It can fetch the sourcecode for a random project to test, if the connection is established. The sonar plugin can terminate the connection to the respository for a given command.
 
 ***

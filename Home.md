@@ -10,6 +10,14 @@ We come together as a team to expand ModelBus.
 
 Our team consists of five computer science MSc students who are motivated to find a stable solution for the given task.
 
+* Alexander Dümont
+* Arsenij Solovjev
+* Damla Durmaz
+* Ferhat Beyaz
+* Markus Rudolph
+* Sebastian Barthel
+
+
 ### The Task
 
 Our target is to expand SONAR to cooperate with ModelBus. 

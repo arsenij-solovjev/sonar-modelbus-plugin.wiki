@@ -22,7 +22,7 @@ Our team consists of five computer science MSc students who are motivated to fin
 
 Our target is to expand SONAR to cooperate with ModelBus. 
 Sonar is an open source software quality platform. Sonar uses various static code analysis tools such as Checkstyle, PMD,FindBugs to extract software metrics, which then can be used to improve software quality. 
-It should be possible to cooperate with the ModelBus repository. Another point is to add a lot of different metrics from different sources that work on different models.
+It should be possible to cooperate with the ModelBus repository. Another point is to add a lot of different metrics from different sources that work on various models.
 
 ## Requirements
 

@@ -1,4 +1,4 @@
-On this page, the requirements for our projects are hold. For each new upcoming requirement, we create a new table or update the requirement in the corresponding table.
+On this page, the requirements for the project are hold. For each new upcoming requirement, we create a new table or update the requirement in the corresponding table.
 
 ### Brief overview
 1. Create a plugin for sonar

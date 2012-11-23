@@ -24,7 +24,7 @@ On this page, the requirements for the project are hold. For each new upcoming r
 
 * **Requirement Number**: 2
 * **Requirement**: Comprehend and cooperate with ModelBus repository
-* **Description**: ModelBus has an own repository, where it stores artefacts of the tools, which are connected to the ModelBus via adapters. It must be understand, how ModelBus connects to the repository and how an external tool (like a sonar plugin) can do this. 
+* **Description**: ModelBus has an own repository, where it stores artefacts of the tools, which are connected to the ModelBus via adapters. It must be understood, how ModelBus connects to the repository and how an external tool (like a sonar plugin) can do this. 
 * **Type**: functional
 * **Dependencies**:	#1
 * **Priority**: high

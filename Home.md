@@ -46,5 +46,6 @@ See [Requirements](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wik
 3. [Sonar Plugin Architecture](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Sonar-Plugin-Architecture)
 4. [Sonar Plugin Development](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Sonar-Plugin-Development)
 5. [Metrino](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Metrino)
-6. [Known Interfaces](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Interfaces) - a short description of the interfaces we will most probably use. Very coarse-grained at the moment
-7. [HowTo: SOAP Client](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/HowTo:-SOAP-Client) - how to generate a client for a .wsdl using the apache cxf maven plugin
+6. [Installation Manual for Developement](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/installation)
+7. [Known Interfaces](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Interfaces) - a short description of the interfaces we will most probably use. Very coarse-grained at the moment
+8. [HowTo: SOAP Client](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/HowTo:-SOAP-Client) - how to generate a client for a .wsdl using the apache cxf maven plugin

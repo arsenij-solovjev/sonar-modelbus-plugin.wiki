@@ -1,6 +1,5 @@
-#Installation
-
 For development following software components are needed:
+
 * Java 1.6
 	* we tested the software with Java 1.6/1.7
 	* you can get those from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)

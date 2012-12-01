@@ -3,10 +3,7 @@ The first meeting started with a presentation of the work of the Frauenhofer Ins
 
 The course is guided by [Prof. Dr. Ina Schieferdecker](http://www.fokus.fraunhofer.de/de/motion/ueber_motion/unser_team/schieferdecker_ina/index.jsp). Our project group works with three computer scientists from the Fraunhofer FOKUS institute in Berlin ([Tom Ritter](http://www.fokus.fraunhofer.de/de/motion/ueber_motion/unser_team/ritter_tom/index.jsp), [Christian Hein](http://www.fokus.fraunhofer.de/de/motion/ueber_motion/unser_team/hein_christian/index.jsp) and Michael Wagner).
 
-At this meeting we first got a general introduction to modelbased engineering. 
-
--
-- Aufgabe: UML Model mit Papyrus für eine Firma
+At this meeting we first got a general introduction to modelbased engineering. Therefore we reviewed learning methods of abstraction to focus on creating and exploiting domain models (that is, abstract representations of the knowledge and activities that govern a particular application domain), rather than on the computing (or algorithmic) concepts. We also got a small overview over the main software development processes (waterfall model, v-model and so on). Our first task for the following week should be to create an UML diagram with Papyrus for a generic firm.
 
 ## Meeting 02 - 22.10.2012
 - Besprechung Lösung der ersten Aufgabe

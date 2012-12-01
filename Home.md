@@ -1,3 +1,5 @@
+![Modelbus Sonar Plugin](https://www.dropbox.com/s/r6f1gg52szn6qim/modelbussonar.png)
+
 ## Introduction
 
 ###  Motivation

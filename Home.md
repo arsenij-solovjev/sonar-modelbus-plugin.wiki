@@ -39,6 +39,9 @@ It should be possible to cooperate with the ModelBus repository. Another goal is
 
 See [Requirements](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Requirements) for a detailled description of them.
 
+## Project Diary
+We took notes for all project meetings to protocol the overall progress. You can find the protocols [here](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Project-Diary). 
+
 ## Overview
 
 1. [Modelbus](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Modelbus)

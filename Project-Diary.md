@@ -26,6 +26,10 @@ The task for the following meeting was to specify the requirements more and to p
 The weekly meeting at university wasnt taking place this week, so we decided to meet and work together in the team. We therefore organized a hackethon, where we installed the software (some had build problems during the installation of the components). We also worked out an architecture concept and created a few diagrams to show our progress.
 
 ## Meeting 07 - 26.11.2012
-We presented our new requirements and the architecture. Our architecture concept was regarded to be good enough, so we are good to start the developement of the plugin. From now on, we focus on more technical tasks.
+We presented our new requirements and the architecture. Our architecture concept was regarded to be good enough, so we are good to start the developement of the plugin.
+
+![Architecture Concept](https://dl.dropbox.com/s/x1grqpxeh6ovm97/architecture.png?dl=1)
+
+From now on, we focus on more technical tasks.
 
 ## Meeting 08 - 03.12.2012

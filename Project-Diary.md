@@ -1,7 +1,7 @@
 ## Meeting 01 - 15.10.2012
 The first meeting started with a presentation of the work of the Frauenhofer Institute, which is part of the Frauenhofer Society. The Frauenhofer Society is a german research organization with 60 institutes spread throughout Germany, each focusing on different fields of applied science (as opposed to the Max Planck Society, which works primarily on basic science).
 
-Our project group works with three computer scientists from the Fraunhofer FOKUS institute in Berlin ([Tom Ritter](http://www.fokus.fraunhofer.de/de/motion/ueber_motion/unser_team/ritter_tom/index.jsp), [Christian Hein](http://www.fokus.fraunhofer.de/de/motion/ueber_motion/unser_team/hein_christian/index.jsp) and XXX).
+The course is guided by [Prof. Dr. Ina Schieferdecker](http://www.fokus.fraunhofer.de/de/motion/ueber_motion/unser_team/schieferdecker_ina/index.jsp). Our project group works with three computer scientists from the Fraunhofer FOKUS institute in Berlin ([Tom Ritter](http://www.fokus.fraunhofer.de/de/motion/ueber_motion/unser_team/ritter_tom/index.jsp), [Christian Hein](http://www.fokus.fraunhofer.de/de/motion/ueber_motion/unser_team/hein_christian/index.jsp) and Michael Wagner).
 
 At this meeting we first got a general introduction to modelbased engineering. 
 

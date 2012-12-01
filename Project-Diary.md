@@ -30,6 +30,8 @@ We presented our new requirements and the architecture. Our architecture concept
 
 ![Architecture Concept](https://dl.dropbox.com/s/x1grqpxeh6ovm97/architecture.png?dl=1)
 
+![Architecture Sequence Diagram](https://dl-web.dropbox.com/get/Modellgetriebene%20Softwareentwicklung/presentation_architecture/sequencediagram.jpg?w=4d9883d3)
+
 From now on, we focus on more technical tasks.
 
 ## Meeting 08 - 03.12.2012

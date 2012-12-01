@@ -1,4 +1,4 @@
-![Modelbus Sonar Plugin](https://www.dropbox.com/s/r6f1gg52szn6qim/modelbussonar.png)
+![Modelbus Sonar Plugin](http://s14.directupload.net/images/121201/5vp7jolq.png)
 
 ## Introduction
 

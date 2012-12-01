@@ -18,18 +18,14 @@ The first meetings were like an introduction to modelbased engineering. We got a
 The task for the following week was to install and test Sonar and the Modelbus repository, which is a system containing models and source code, that should be analysed with Sonar (that was our task). Another task was to  work out some first requirements.
 
 ## Meeting 05 - 12.11.2012
-- Besprechung der Anforderungen
-- Alle Lösungen waren noch nicht exakt genug, daher bis zum nächsten Termin einen genauen Anforderungskatalog erstellen
-- Außerdem: Architektur-Konzept
+We presented the requirement list, which of course was not specific enough. We simply did not have much knowledge about the task and about plugin developement for Sonar. Other teams had the same issue, their results were not specific as well.
+
+The task for the following meeting was to specify the requirements more and to provide a first architecture concept. You can find the new requirement list [here](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Requirements).
 
 ## Meeting 06 (Hackathon) - 23.11.2012
-- Meeting an der Uni fiel aus
-- Treffen um ein Architektur-Konzept zu erstellen
-- Probleme bei der Installation von Sonar und Modelbus beheben (hauptsächlich Build-Schwierigkeiten)
+The weekly meeting at university wasnt taking place this week, so we decided to meet and work together in the team. We therefore organized a hackethon, where we installed the software (some had build problems during the installation of the components). We also worked out an architecture concept and created a few diagrams to show our progress.
 
 ## Meeting 07 - 26.11.2012
-- Vorstellungen der neuen Anforderungen, diese sind nun komplett und exakt
-- Architekturkonzept und Service-Ablauf (Sequenzdiagram) akzeptiert
-- "Einfach weiterarbeiten"
+We presented our new requirements and the architecture. Our architecture concept was regarded to be good enough, so we are good to start the developement of the plugin. From now on, we focus on more technical tasks.
 
 ## Meeting 08 - 03.12.2012

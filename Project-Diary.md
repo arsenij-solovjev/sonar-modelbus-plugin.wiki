@@ -13,12 +13,9 @@ The solutions of the UML profile were not as expected. All teams had different p
 
 ## Meeting 04 - 05.11.2012
 
-- Vorstellung und Besprechung der Projektaufgaben
-- Aufteilung in Gruppen
-- Innerhalb der Gruppe: Kurzes Brainstorming zum Thema
-- Besprechung des Kenntnisstandes jeder Person in der Gruppe
-- Aufgabe an alle: Einarbeiten in Sonar und Modelbus (erste Tests)
-- Aufgabe bis zum nächsten Meeting: Anforderungen
+The first meetings were like an introduction to modelbased engineering. We got a few tasks to do, but nothing fancy. In this meeting the project tasks were presented. There were a bunch of tasks. In most cases a tool for a special case was needed and so we should implement it. We wanted to take the Sonar task and we were lucky, because nobody else wanted to take this task. With the teams we made a small brainstorming to get a feeling for the task. In this brainstorming we collected our knowledge about static code analysis and especially Sonar. Because of the fact some team members already had worked with Sonar, they gave us a short introduction to code analysis with Sonar.
+
+The task for the following week was to install and test Sonar and the Modelbus repository, which is a system containing models and source code, that should be analysed with Sonar (that was our task). Another task was to  work out some first requirements.
 
 ## Meeting 05 - 12.11.2012
 - Besprechung der Anforderungen

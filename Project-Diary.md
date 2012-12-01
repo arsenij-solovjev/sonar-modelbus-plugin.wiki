@@ -9,10 +9,10 @@ At this meeting we first got a general introduction to modelbased engineering. T
 We presented all solutions for the task with the firm. There where surprisingly different solutions for the task. So there were actually no right or wrong solutions. For example: An employee was a full-time, half-time or even extern worker. We modeled that with having an ENUM containing those items. Others used inheritance to model such a system. The next task was to create an UML profile for this firm.
 
 ## Meeting 03 - 29.10.2012
-- Besprechung der Ergebnisse
-- Da viele die Aufgabe nicht richtig gemacht haben, hat nur eine Person aus unserer Gruppe vorgestellt
+The solutions of the UML profile were not as expected. All teams had different profiles and although there is no right and wrong again everybody had problems with Papyrus. In many cases Eclipse just did not react to changes in the diagram or did not do the expected operations. Only one person had no problems with Eclipse, so this person presented its profile. So the difficulty wasnt to create the profile, but to get this plugin working.
 
 ## Meeting 04 - 05.11.2012
+
 - Vorstellung und Besprechung der Projektaufgaben
 - Aufteilung in Gruppen
 - Innerhalb der Gruppe: Kurzes Brainstorming zum Thema

@@ -12,16 +12,16 @@ h2. Our Team
 
 Our team consists of five computer science MSc students who are motivated to find a stable solution for the given task.
 
-* Alexander Dümont ([a-d](https://github.com/a-d))
-* Arsenij Solovjev ([arsenij-solovjev](https://github.com/arsenij-solovjev))
-* Damla Durmaz ([dildik](https://github.com/dildik))
-* Ferhat Beyaz ([fb13](https://github.com/fb13))
-* Markus Rudolph ([Lotes](https://github.com/Lotes))
-* Sebastian Barthel ([akrillo89](https://github.com/akrillo89))
+* Alexander Dümont ("a-d":https://github.com/a-d)
+* Arsenij Solovjev ("arsenij-solovjev":https://github.com/arsenij-solovjev)
+* Damla Durmaz ("dildik":https://github.com/dildik)
+* Ferhat Beyaz ("fb13":https://github.com/fb13)
+* Markus Rudolph ("Lotes":https://github.com/Lotes)
+* Sebastian Barthel ("akrillo89":https://github.com/akrillo89)
 
 h2. The product customer
 
-[Frauenhofer and the Wikipage of the project](https://extsvnsrv.fokus.fraunhofer.de/cc/motion/fu-mde-ws12-13/wiki/WikiStart)
+"Frauenhofer and the Wikipage of the project":https://extsvnsrv.fokus.fraunhofer.de/cc/motion/fu-mde-ws12-13/wiki/WikiStart
 
 h2. The Task
 
@@ -39,11 +39,11 @@ h1. Requirements
 6. Analyse sourcecodes
 7. Plugin must work as efficient as possible
 
-See [Requirements](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Requirements) for a detailled description of them.
+See "Requirements":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Requirements for a detailled description of them.
 
 h1. Project Diary
 
-We took notes for all project meetings to protocol the overall progress. You can find the protocols [here](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Project-Diary). 
+We took notes for all project meetings to protocol the overall progress. You can find the protocols "here":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Project-Diary. 
 
 h1. Overview
 

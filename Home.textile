@@ -1,4 +1,4 @@
-![Modelbus Sonar Plugin](http://s14.directupload.net/images/121201/sv9t6txw.png)
+!http://s14.directupload.net/images/121201/sv9t6txw.png(Modelbus Sonar Plugin)!
 
 h1. Introduction
 

@@ -46,23 +46,25 @@ We took notes for all project meetings to protocol the overall progress. You can
 
 ## Progress
 
-Name	Anfang	Frühestes_Ende	Prozent_Abgeschlossen	Priorität
-Explore Modelbus	Mo 05.11.12	Fr 09.11.12	100%	500
-Explore Sonar	Mo 05.11.12	Fr 09.11.12	100%	5
-Sonar documentation	Mo 05.11.12	Fr 09.11.12	100%	5
-Sonar plugin documentation	Mo 05.11.12	Fr 09.11.12	100%	5
-Modelbus documentation	Mo 05.11.12	Fr 09.11.12	100%	5
-Requirements	Mo 05.11.12	Di 20.11.12	100%	8
-Software architecture	Mo 12.11.12	Fr 23.11.12	100%	8
-Setup Modelbus Repository Server	Mo 19.11.12	Do 06.12.12	64%	10
-Example Sonar plugin	Mo 19.11.12	Fr 23.11.12	100%	10
-Activity diagram Modelbus Repository, Sonar Plugin and Metrino Service 	Di 20.11.12	Mo 26.11.12	100%	8
-Meeting protocols	Mo 19.11.12	Fr 23.11.12	100%	5
-Wiki Logo and header	Mo 19.11.12	Mi 21.11.12	100%	3
-Installation manual	Mo 26.11.12	Fr 30.11.12	20%	5
-Milestone definitions and description	Mo 26.11.12	Fr 30.11.12	20%	5
-Multilanguage(different programming languages) support in sonar plugins	Mo 26.11.12	Fr 30.11.12	20%	10
-SOAP Client Metrino	Mo 26.11.12	Fr 30.11.12	50%	10
+table{border:1px solid black}.
+Name|Anfang|Frühestes_Ende|Prozent_Abgeschlossen|Priorität
+Explore Modelbus|Mo 05.11.12|Fr 09.11.12|100%|500
+Explore Sonar|Mo 05.11.12|Fr 09.11.12|100%|5
+Sonar documentation|Mo 05.11.12|Fr 09.11.12|100%|5
+Sonar plugin documentation|Mo 05.11.12|Fr 09.11.12|100%|5
+Modelbus documentation|Mo 05.11.12|Fr 09.11.12|100%|5
+Requirements|Mo 05.11.12|Di 20.11.12|100%|8
+Software architecture|Mo 12.11.12|Fr 23.11.12|100%|8
+Setup Modelbus Repository Server|Mo 19.11.12|Do 06.12.12|64%|10
+Example Sonar plugin|Mo 19.11.12|Fr 23.11.12|100%|10
+Activity diagram Modelbus Repository, Sonar Plugin and Metrino Service |Di 20.11.12|Mo 26.11.12|100%|8
+Meeting protocols|Mo 19.11.12|Fr 23.11.12|100%|5
+Wiki Logo and header|Mo 19.11.12|Mi 21.11.12|100%|3
+Installation manual|Mo 26.11.12|Fr 30.11.12|20%|5
+Milestone definitions and description|Mo 26.11.12|Fr 30.11.12|20%|5
+Multilanguage(different programming languages) support in sonar plugins|Mo 26.11.12|Fr 30.11.12|20%|10
+SOAP Client Metrino|Mo 26.11.12|Fr 30.11.12|50%|10
+
 
 
 ## Overview

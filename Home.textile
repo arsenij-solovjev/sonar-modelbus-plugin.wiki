@@ -65,7 +65,7 @@ h1. Progress and milestones
 |Multilanguage(different programming languages) support in sonar plugins|Mo 26.11.12|Fr 30.11.12|20%|10|
 |SOAP Client Metrino|Mo 26.11.12|Fr 30.11.12|50%|10|
 
-"Chart":http://s14.directupload.net/file/d/3092/wzjtkxqn_jpg.htm
+!http://s14.directupload.net/images/121202/wzjtkxqn.jpg(Chart)!
 
 h1. Overview
 

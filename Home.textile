@@ -2,13 +2,13 @@
 
 h1. Introduction
 
-###  Motivation
+h2.  Motivation
 
 Software development processes are usually divided into different phases. Examples are the requirement analysis, the design phase or the testing phase. Different process models like the waterfall model, or the V-model describe this process. A special form of software developement is model driven software developement. In all phases models are in main focus. It’s an important way to deal with complexity of huge systems. 
 In order to achieve a seamless integration between tools and the work of the developement team it’s important to decide, how information can be stored and reused in a transparent way. One possible approach is ModelBus. 
 We come together as a team to expand ModelBus.
 
-### Our Team
+h2. Our Team
 
 Our team consists of five computer science MSc students who are motivated to find a stable solution for the given task.
 
@@ -19,17 +19,17 @@ Our team consists of five computer science MSc students who are motivated to fin
 * Markus Rudolph ([Lotes](https://github.com/Lotes))
 * Sebastian Barthel ([akrillo89](https://github.com/akrillo89))
 
-### The product customer
+h2. The product customer
 
 [Frauenhofer and the Wikipage of the project](https://extsvnsrv.fokus.fraunhofer.de/cc/motion/fu-mde-ws12-13/wiki/WikiStart)
 
-### The Task
+h2. The Task
 
 Our goal is to expand SONAR to cooperate with ModelBus. 
 Sonar is an open source software quality platform. Sonar uses various static code analysis tools such as Checkstyle, PMD,FindBugs to extract software metrics, which then can be used to improve software quality. 
 It should be possible to cooperate with the ModelBus repository. Another goal is to be able to use ModelBus's Metrino to calculate metrics on models, and eventually provide new metrics.
 
-## Requirements
+h1. Requirements
 
 1. Create a plugin for sonar
 2. Comprehend and cooperate with ModelBus repository
@@ -41,11 +41,12 @@ It should be possible to cooperate with the ModelBus repository. Another goal is
 
 See [Requirements](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Requirements) for a detailled description of them.
 
-## Project Diary
+h1. Project Diary
 We took notes for all project meetings to protocol the overall progress. You can find the protocols [here](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Project-Diary). 
 
-## Overview
+h1. Overview
 
+1. "Modelbus(Section Modelbus)":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Modelbus
 1. [Modelbus](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Modelbus)
 2. [Sonar](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Sonar)
 3. [Sonar Plugin Architecture](https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Sonar-Plugin-Architecture)

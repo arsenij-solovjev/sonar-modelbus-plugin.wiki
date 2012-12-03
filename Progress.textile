@@ -18,6 +18,6 @@
 |Sonar Plugin - basic task solution|Di 04.12.12|Do 13.12.12|0%|10|
 |Milestone #1|Do 13.12.12|Do 13.12.12|0%|10|
 
-We created our first milestone on 17th december 2012. Our target is to finish the first prototype of the sonar plugin. It should support basic opertions with modelbus and metrino.
+We created our first milestone on 17th december 2012. Our target is to finish the first prototype of the sonar plugin. It should support basic operations with modelbus and metrino.
 
 !http://s7.directupload.net/images/121203/kzo2mekp.jpg!

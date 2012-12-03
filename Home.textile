@@ -47,7 +47,7 @@ We took notes for all project meetings to protocol the overall progress. You can
 
 h1. Progress and milestones
 
-We gather all issue informations to demontrate our progress and our milestones. Visit our "progress section":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Progress for more informations.
+We gather all issue informations to demontrate our progress and our milestones. Visit our "progress section":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Progress for more information.
 
 h1. Overview
 

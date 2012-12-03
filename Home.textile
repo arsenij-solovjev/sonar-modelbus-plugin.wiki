@@ -46,7 +46,8 @@ h1. Project Diary
 We took notes for all project meetings to protocol the overall progress. You can find the protocols "here":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Project-Diary. 
 
 h1. Progress and milestones
-We try to gather all progress informations to succeed our milestones. Visit our "progress section":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Progress
+
+We gather all issue informations to demontrate our progress and our milestones. Visit our "progress section":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Progress for more informations.
 
 h1. Overview
 

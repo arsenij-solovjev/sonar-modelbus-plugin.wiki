@@ -26,7 +26,7 @@ h2. The product customer
 h2. The Task
 
 Our goal is to expand SONAR to cooperate with ModelBus. 
-Sonar is an open source software quality platform. Sonar uses various static code analysis tools such as Checkstyle, PMD,FindBugs to extract software metrics, which then can be used to improve software quality. 
+Sonar is an open source software quality platform. Sonar uses various static code analysis tools such as Checkstyle, PMD, FindBugs to extract software metrics, which then can be used to improve software quality. 
 It should be possible to cooperate with the ModelBus repository. Another goal is to be able to use ModelBus's Metrino to calculate metrics on models, and eventually provide new metrics.
 
 h1. Requirements

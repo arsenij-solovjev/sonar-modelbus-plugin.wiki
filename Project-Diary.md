@@ -35,3 +35,12 @@ We presented our new requirements and the architecture. Our architecture concept
 From now on, we focus on more technical tasks.
 
 ## Meeting 08 - 03.12.2012
+At this meeting, we presented the current results. The result is, that our WSDL client can connect to the ModelBus repository. The ModelBus service is now successfully driven on our test system and it is planned to connect successfully to the Metrino service.
+
+In the discussion with the project head members, they suggested to use a customer instead of a WSDL client to connect to the ModelBus repository. The customer is a type of client servive, which do not communicate with the service with WSDL but instead connects directly to the Java interface of ModelBus.
+
+After discussing this point, other questions arised conerning object-oriented metrics for models:
+
+* What kind of properties can be analysed on object-oriented code?
+* Into what extend can analyse of object-oriented code applied to object-oriented models?
+* Requirement: Sonar shall be capable to analyse object-oriented code, too. These analysis shall be applied to models, too.

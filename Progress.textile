@@ -24,4 +24,4 @@
 
 We created our first milestone on 17th december 2012. Our target is to finish the first prototype of the sonar plugin. It should support basic operations with modelbus and metrino.
 
-http://s1.directupload.net/images/121210/yo8uim66.jpg
+"Visuial overview":http://s1.directupload.net/images/121210/yo8uim66.jpg

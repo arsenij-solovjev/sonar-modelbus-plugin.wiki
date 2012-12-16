@@ -8,3 +8,5 @@ In OCL there are 7 constraints to distinguish:
 5. If there is a state transition, guards have to apply.
 
 With this set of rules, we can define metrics on the models.
+
+You can find a complete OCL specification [here](http://www.omg.org/spec/OCL/2.2/).

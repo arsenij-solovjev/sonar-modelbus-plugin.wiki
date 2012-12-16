@@ -44,3 +44,28 @@ After discussing this point, other questions arised conerning object-oriented me
 * What kind of properties can be analysed on object-oriented code?
 * Into what extend can analyse of object-oriented code applied to object-oriented models?
 * Requirement: Sonar shall be capable to analyse object-oriented code, too. These analysis shall be applied to models, too.
+
+## Meeting 09 - 10.12.2012
+At the beginning of this meeting, we presented our current results and reported some problems. Our biggest problem was, that during the installation process of Metrino, a lot of Eclipse libraries must be installed by hand. As we reported this problem to the organizer of this course, he answered that in theory, a manually installation of Eclipse libraries is not required but in practice, some Eclipse libraries must be integrated.
+
+Another discussion point was, that we wrote a message to the developers of ModelBus and Metrino and asked them about a consumer, which can connect to the ModelBus repository without an own WSDL client. We tried it with the consumer but unfortunately, it did not work. Therefore, we connected manually to the ModelBus repository. Additionally, we wanted to connect to the Metrino service but we discovered, that Metrino can just be reached locally. Even in the same network, the connection did not work.
+
+We explained our organizer, that we still not know how to send our metrics to Metrino, thus we need an API documentation.
+
+We told our organizer about the complex installation process of ModelBus: To configure ModelBus, the ModelBus-Root for the local service must be pointed to a config file, which points to a remote server. 
+
+An additional discussion point was, that there is no list of dependent libraries for the configuration of ModelBus.
+
+Our organizer told us, that he will send us a front-end for the Metrino service, so that we can understand which metrics Metrino can use.
+
+The last point of discussion was, that one of our team members had the idea, that models can be translated into Java code, which can then be analyzed statically by Sonar. But this would break a requirement, which says that a model must be analysable, too.
+
+### In brief:
+
+* Integration of Metrino in Eclipse needs a lot of libraries
+* Communication to ModelBus not possible with consumer (until now)
+* Metrino service can not be reached in the same network (just on localhost)
+* Metrino API documentation is missing
+* inconvenient configuration of ModelBus
+* No list of dependent libraries available
+* Models may not be transformed to Java code, thus must be analyzed as models

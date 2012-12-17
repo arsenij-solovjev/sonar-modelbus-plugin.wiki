@@ -69,3 +69,10 @@ The last point of discussion was, that one of our team members had the idea, tha
 * inconvenient configuration of ModelBus
 * No list of dependent libraries available
 * Models may not be transformed to Java code, thus must be analyzed as models
+
+## Meeting 10 - 17.12.2012
+- Checkout des Modelbus repositories im PLugin funktioniert nicht, wir erhalten eine ServiceConstructionException. In der Standalone Java-Anwendung funktioniert der Checkout.
+- Wir sollen eine Mail an die Modelbus-Leute schicken mit unserem Fehler und auf eine Antwort warten.
+- Metrino-Service hat Funktion checkModels, die keinen Rückgabewert hat. Wie soll das funktionieren? In der WSDL ist der Rückgabewert enthalten, in dem generierten Client aber nicht mehr.
+- Bei einem Model-check kommt es zu einer SVN Exception. Haben die Vermutung, dass das Model in einem Repository eingecheckt werden muss bevor es analysiert wird.
+- Lektion aus dem Meeting: Wenn die Projektleitung zwei Tage nicht auf Emails antwortet, sollen wir "nachtreten"

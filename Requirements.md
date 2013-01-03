@@ -17,7 +17,7 @@ On this page, the requirements for the project are hold. For each new upcoming r
 * **Type**: functional
 * **Dependencies**:	-:- (should be done first)
 * **Priority**: high
-* **State**: close
+* **State**: closed
 * **Fit Criterion**:	The plugin can be build and runs on a chosen server. A client connects to the Modelbus server and understands the WSDL interface. The client receives a message from the WSDL interface of the Modelbus server. 
 
 ***

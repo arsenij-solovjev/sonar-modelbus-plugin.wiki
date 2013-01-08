@@ -4,6 +4,8 @@ SMM distinguishes between **measures** as the evaluation process of particular q
 * BinaryMeasure
 * CollectiveMeasure
 
+The measures are calculated in a given scope, which has to be specified with `scope="x"`, where `x` is the id of a scope element, specified with `xsi:type="SoftwareMetricsMetamodel2:Scope"`.
+
 The following code is an examplary SMM file:
 
     <?xml version="1.0" encoding="UTF-8"?>

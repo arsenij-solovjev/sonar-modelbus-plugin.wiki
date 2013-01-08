@@ -1,4 +1,4 @@
-As y
+SMM distinguishes between **measures** as the evaluation process of particular quality aspects of software artifacts and **measurements** which can be interpreted as the results of those processes.
 
     <?xml version="1.0" encoding="UTF-8"?>
     <SoftwareMetricsMetamodel2:SMMModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:SoftwareMetricsMetamodel2="http://www.omg.org/ADM/SMM2" xmi:id="_yApJAUg1EeKruqZzbpGpkA" metaModelPackageURI="http://www.eclipse.org/uml2/3.0.0/UML">

@@ -1,8 +1,8 @@
 SMM distinguishes between **measures** as the evaluation process of particular quality aspects of software artifacts and **measurements** which can be interpreted as the results of those processes. SMM specifies several types of measures and measurements for different outcome values:
-> * DimensionalMeasure
-> * DirectMeasure
-> * BinaryMeasure
-> * CollectiveMeasure
+* DimensionalMeasure
+* DirectMeasure
+* BinaryMeasure
+* CollectiveMeasure
 
 The following code is an examplary SMM file:
 

@@ -35,4 +35,4 @@ The following code is an examplary SMM file:
         <sMMElement xsi:type="SoftwareMetricsMetamodel2:Observation" xmi:id="_NDmxUUg8EeKe9JB-jPya7w">
             <whenObserved xmi:id="_NDmxUkg8EeKe9JB-jPya7w" value="1355743418577"/>
         </sMMElement>
-    </SoftwareMetricsMetamodel2:SMMModel>`
+    </SoftwareMetricsMetamodel2:SMMModel>

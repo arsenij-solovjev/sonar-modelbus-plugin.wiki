@@ -60,3 +60,4 @@ h1. Overview
 7. "Known Interfaces(a short description of the interfaces we will most probably use. Very coarse-grained at the moment)":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Interfaces
 8. "HowTo: SOAP Client(how to generate a client for a .wsdl using the apache cxf maven plugin)":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/HowTo:-SOAP-Client
 9. "Software-Environment & Architecture":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Architecture
+10. "Metrics Input File (SMM)":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Metrics-Input-File-SMM

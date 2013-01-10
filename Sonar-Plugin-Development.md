@@ -43,27 +43,36 @@ A sensor is invoked once during the analysis of the project. The sensor then can
 ### Decorator
 Decorators are used when all sensors have completed their work. The decorate method is called on every resource of a certain level bottom up. Decorators load (SELECT) and save (INSERT) measures. Because of contextual calls it is only possible to access the resource and its children. So decorators are generally used  to consolidate measured at higher levels that have been added by sensors at lower levels.
 
-## Create front-end in Sonar for plugins
+## Modify the front-end of Sonar and working with sensors and decorators
 
 Our plugin front-end consists of the following structure:
 
 **Package edu.swp.modelbus.reference**
-ModelbusMetrics.java
-_Our class ModelsbusMetrics implements the Metrics Interface of Sonar. In this file we define all Metrics that we'll create in other files. The obligatory metric definitions consist of the name, key and the return type. Optionally you can add more parameters with the description, direction, setQualitativ,  and setDomain methods. At least we have to define the method getMetrics() because of the interface Metrics. In this method we add all metrics to an array list and set this as return value of the getMetrics() method._
 
-ModelbusPlugin.java
-_This file is the main entry point for Sonar. With annotations we can define some Plugin meta data like the description and the name. The class ModelbusPlugin extends the class SonarPlugin and has the method getExtensions(). We add in this method all Sonar extensions that we want to use like definition classes. batch classes or ui classes._
+_ModelbusMetrics.java_
+
+Our class ModelsbusMetrics implements the Metrics Interface of Sonar. In this file we define all Metrics that we'll create in other files. The obligatory metric definitions consist of the name, key and the return type. Optionally you can add more parameters with the description, direction, setQualitativ,  and setDomain methods. At least we have to define the method getMetrics() because of the interface Metrics. In this method we add all metrics to an array list and set this as return value of the getMetrics() method.
+
+_ModelbusPlugin.java_
+
+This file is the main entry point for Sonar. With annotations we can define some Plugin meta data like the description and the name. The class ModelbusPlugin extends the class SonarPlugin and has the method getExtensions(). We add in this method all Sonar extensions that we want to use like definition classes. batch classes or ui classes.
 
 **Package edu.swp.modelbus.batch**
-ExampleSensor.java
-_We created an exampleSensor to demonstrate how it must be defined. In this file it's possible to do all things you like to do. An example would be to connect to a server. In our case we don't need a sensor._
 
-RandomDecorator.java
-_Our first decorator is a real random decorator. It will give a random value to all files._
+_ExampleSensor.java_
+
+We created an exampleSensor to demonstrate how it must be defined. In this file it's possible to do all things you like to do. An example would be to connect to a server. In our case we don't need a sensor.
+
+_RandomDecorator.java_
+
+Our first decorator is a real random decorator. It will give a random value to all files.
 
 **Package edu.swp.modelbus.ui**
-ExampleFooter.java
-_It's possible to change the layout with plugins. This file implements the interface Footer. We just add the method getHtml() and return an example text to change the front-end layout of sonar.
 
-ExampleRubyWidget.java
-_We can also add Widgets. The administrator can add widgets to the users layout. If our sensors get some values, the can be written from our widget and presented with plain text or with visual objects._
+_ExampleFooter.java_
+
+It's possible to change the layout with plugins. This file implements the interface Footer. We just add the method getHtml() and return an example text to change the front-end layout of sonar.
+
+_ExampleRubyWidget.java_
+
+We can also add Widgets. The administrator can add widgets to the users layout. If our sensors get some values, the can be written from our widget and presented with plain text or with visual objects.

@@ -19,7 +19,13 @@ For development following software components are needed:
 	* [here](http://www.modelbus.org/modelbus/downloads/current/site) is the update site
 	* select only the ModelBus Team Provider
 * Modelbus 1.9.7
-	* download it from [here](http://www.modelbus.org/modelbus/index.php/downloads/current-release)
+	* download it from [here](http://www.fokus.fraunhofer.de/files/file.php?h=Rcc8351d66e35a7e0df7740402bbfe7e5)
+        * download the Eclipse from ftp://ftp.fokus.fraunhofer.de/pub/motion/FUBerlin/
+        * from the plugins folder of the Eclipse copy the following jars into the $MODELBUS_SERVER_HOME/bin/plugins
+            * de.fraunhofer.fokus.metrino.ruleEvaluator_1.0.0.jar
+            * de.fraunhofer.fokus.metrino.measure_1.0.0.201212171130.jar
+                 
+
 
 # How to get a working Sonar plugin project in Eclipse
 

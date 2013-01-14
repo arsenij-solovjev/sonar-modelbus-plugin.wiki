@@ -3,7 +3,7 @@ The problem was that we could not connect to the ModelBus repository through the
 The reason was that the ModelBus part could not resolve some bindings in its configuration. That was caused by the missing of a resource. This resource lied in the META-INF folder of the "org.modelbus.cxf.dosgi" jar bundle. The loading of this resource was done over the current context class loader in a ModelBus class:
 
     ClassLoader cl = Thread.currentThread().getContextClassLoader();
-    Enumeration<URL> urls = cl.getResources("META-INF/cxf/bus/bus-extendsion.txt");
+    Enumeration<URL> urls = cl.getResources("META-INF/cxf/bus/bus-extensions.txt");
 	//loading each url...
 
 The problem is that the context classloader of the current thread is not the plugin classloader.

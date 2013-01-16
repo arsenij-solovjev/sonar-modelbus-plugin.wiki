@@ -6,6 +6,8 @@ SMM distinguishes between **measures** as the evaluation process of particular q
 
 The measures are calculated in a given scope, which has to be specified with `scope="x"`, where `x` is the id of a scope element, specified with `xsi:type="SoftwareMetricsMetamodel2:Scope"`. Every measure also is part of a category, therefore it has to define its category with `category="x"`, where `x` is the id of a category element, specified with `xsi:type="SoftwareMetricsMetamodel2:SMMCategory"`. This way measures can be categorized, so that one can measure different metrics in the same SMM file. Every category has an attribute `measureElement`, which simply holds the ids of the measures in the category. The results of the measures are saved in a measurement with `xsi:type="SoftwareMetricsMetamodel2:DirectMeasurement"`. The id of this element has to be saved in the `measurement` attribut in the measure.
 
+For more information, see [Software Metrics Metamodel (SMM) on Wikipedia](http://en.wikipedia.org/wiki/Software_Metrics_Metamodel).
+
 The following code is an examplary SMM file:
 
     <?xml version="1.0" encoding="UTF-8"?>

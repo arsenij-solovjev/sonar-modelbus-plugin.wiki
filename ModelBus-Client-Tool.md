@@ -7,3 +7,5 @@ We created a tool for checking in and out files from/to the ModelBus repository.
     Use
       make checkout URI=http://uri.de/location/in/repository/file.txt FILENAME=location/to/local/file.txt
     to checkout a file from the repository located at URI to a local position defined by the FILENAME.
+
+Changes can be made at the Client.java file. You compile it by calling "make install". This will compile and assemble the client.

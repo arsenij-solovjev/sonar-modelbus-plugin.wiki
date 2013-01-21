@@ -72,7 +72,7 @@ On this page, the requirements for the project are hold. For each new upcoming r
 * **Type**: functional
 * **Dependencies**:	#2
 * **Priority**: high
-* **State**: cancelled, because solution is infeasible with Sonar 
+* **State**: cancelled, because requirement is infeasible with current Sonar version (could be with future versions)
 * **Fit Criterion**:	The plugin fetches normale program source code from the repository. It applies a couple of metrics, which can be chosen from the application interface.
 
 ***

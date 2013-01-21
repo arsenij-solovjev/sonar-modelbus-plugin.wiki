@@ -17,7 +17,7 @@ On this page, the requirements for the project are hold. For each new upcoming r
 * **Type**: functional
 * **Dependencies**:	-:- (should be done first)
 * **Priority**: high
-* **State**: **closed**
+* **State**: **_closed_**
 * **Fit Criterion**:	The plugin can be build and runs on a chosen server. A client connects to the Modelbus server and understands the WSDL interface. The client receives a message from the WSDL interface of the Modelbus server. 
 
 ***
@@ -28,7 +28,7 @@ On this page, the requirements for the project are hold. For each new upcoming r
 * **Type**: functional
 * **Dependencies**:	#1
 * **Priority**: high
-* **State**: **closed**
+* **State**: **_closed_**
 * **Fit Criterion**:	The sonar plugin is able to connect to the ModelBus repository via a command. It can fetch the sourcecode for a random project to test, if the connection is established. The sonar plugin can terminate the connection to the respository for a given command.
 
 ***
@@ -39,7 +39,7 @@ On this page, the requirements for the project are hold. For each new upcoming r
 * **Type**: functional, partly non-functional
 * **Dependencies**:	#4
 * **Priority**: high
-* **State**: **open**
+* **State**: **_open_**
 * **Fit Criterion**:	The sonar plugin sends a model to Metrino with the information which OO metric shall be applied. Metrino returns the results. The results are vizualized. The plugin offers to select at least 10 OO metrics of Metrino to apply to the sent model code.
 
 ***
@@ -50,7 +50,7 @@ On this page, the requirements for the project are hold. For each new upcoming r
 * **Type**: functional
 * **Dependencies**:	#3
 * **Priority**: high
-* **State**: **closed**
+* **State**: **_closed_**
 * **Fit Criterion**:	The plugin fetched a model. It transforms the model into the format of Metrino. For a test case, the transformed model shall be saved in a file and read successfully by Metrino. 
 
 ***
@@ -61,7 +61,7 @@ On this page, the requirements for the project are hold. For each new upcoming r
 * **Type**: functional
 * **Dependencies**:	#5
 * **Priority**: high
-* **State**: **closed**
+* **State**: **_closed_**
 * **Fit Criterion**:	The plugin fetched the whole project tree of the repository. It loads each project into its own directory tree. It traverses the whole directory tree. For each project in its directory tree, it analyzes the code and visualizes it on the web interface.
 
 ***
@@ -72,7 +72,7 @@ On this page, the requirements for the project are hold. For each new upcoming r
 * **Type**: functional
 * **Dependencies**:	#2
 * **Priority**: high
-* **State**: **cancelled**, because requirement is infeasible with current Sonar version (could be with future versions)
+* **State**: **_cancelled_**, because requirement is infeasible with current Sonar version (could be with future versions)
 * **Fit Criterion**:	The plugin fetches normale program source code from the repository. It applies a couple of metrics, which can be chosen from the application interface.
 
 ***
@@ -83,7 +83,7 @@ On this page, the requirements for the project are hold. For each new upcoming r
 * **Type**: non-functional
 * **Dependencies**:	#6
 * **Priority**: middle
-* **State**: **closed**
+* **State**: **_closed_**
 * **Fit Criterion**:	Because of the difficulty of the decision, if it works properly fast, a usability test with the customer must be done, who can tell in a better way, if the product works fast or not.
 
 ***

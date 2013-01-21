@@ -31,13 +31,13 @@ It should be possible to cooperate with the ModelBus repository. Another goal is
 
 h1. Requirements
 
-1. Create a plugin for sonar
-2. Comprehend and cooperate with ModelBus repository
-3. Transfer as many as possible metrics from Metrino to Sonar
-4. Select the model
-5. Traverse the directory tree
-6. Analyse sourcecodes
-7. Plugin must work as efficient as possible
+1. Create a plugin for sonar (closed)
+2. Comprehend and cooperate with ModelBus repository (closed)
+3. Transfer as many as possible metrics from Metrino to Sonar (open)
+4. Select the model (closed)
+5. Traverse the directory tree (closed)
+6. Analyse sourcecodes (cancelled)
+7. Plugin must work as efficient as possible (closed)
 
 See "Requirements":https://github.com/arsenij-solovjev/sonar-modelbus-plugin/wiki/Requirements for a detailled description of them.
 

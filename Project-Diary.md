@@ -123,3 +123,6 @@ needed and therefore, running sonar for different source languages within one so
 - Lösungsvorschlag: Man könnte Zeitstempel vergleichen
 - Metrino macht nämlich Zeitstempel rein
 - Wenn Mailingliste Lösung nicht geht, müssen wir es umgehen mit externe ausführbare Lösung
+
+## Meeting 13 - 21.01.2013
+Hat nicht stattgefunden. Wir haben uns bei Skype getroffen, da wir zu heute Aufgaben hatten: Zusehen, wie man Ergebnisse an SOnar GUI senden kann. XML Parser schreiben. Wir haben bei Skype darüber geredet, welche Anforderungen in welche Art erfüllt werden müssen (wie viele Metriken müssen wir abdecken?) und wie wir verschiedene Value-Werte in der Beispie-XML-Datei nterscheiden können (Timestamp)

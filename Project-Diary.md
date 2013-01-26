@@ -126,3 +126,26 @@ needed and therefore, running sonar for different source languages within one so
 
 ## Meeting 13 - 21.01.2013
 Hat nicht stattgefunden. Wir haben uns bei Skype getroffen, da wir zu heute Aufgaben hatten: Zusehen, wie man Ergebnisse an SOnar GUI senden kann. XML Parser schreiben. Wir haben bei Skype darüber geredet, welche Anforderungen in welche Art erfüllt werden müssen (wie viele Metriken müssen wir abdecken?) und wie wir verschiedene Value-Werte in der Beispie-XML-Datei nterscheiden können (Timestamp)
+
+## Meeting 14 - 26.01.2013
+Heute haben wir einen Hackathon.
+- wir wollen alle einzelteile zusammenfügen
+- zuerst haben wir die SMM-Datei (Beispiel-XML) ins ModelBus Repo eingecheckt
+- nun versuchen wir, den SMM-Parser ins bestehende Projekt einzubinden
+- das Resource-Objekt schreiben wir nun so um, dass es einen InputStream verwendet
+- Grund: Aus dem Repo laden wir die Models ja runter und da wollen wir sie als InputStream verwalten
+- so können wir das ausgecheckte direkt an den Parser übertragen, statt es in einer Datei abzulegen
+
+- Sebastian und Alexander erarbeiten gerade Metriken
+- Sie überlegen sich einige und schreiben dazu OCL auf (Fragen, wie genau sie gearbeitet haben)
+- Im gelieferten ModelBus Eclipse Projekt kann man über die GUI Metriken erstellen
+- Allerdings geht es nicht, es wird immer eine Exception geliefert: 
+
+java.lang.ClassCastException: org.eclipse.uml2.uml.internal.impl.ModelImpl cannot be cast to SoftwareMetricsMetamodel2.SMMModel
+	at SoftwareMetricsMetamodel2.presentation.AbstractSoftwareMetricsMetamodel2Editor$10.execute(AbstractSoftwareMetricsMetamodel2Editor.java:1352)
+	at org.eclipse.ui.actions.WorkspaceModifyOperation$1.run(WorkspaceModifyOperation.java:106)
+	at org.eclipse.core.internal.resources.Workspace.run(Workspace.java:2344)
+	at org.eclipse.ui.actions.WorkspaceModifyOperation.run(WorkspaceModifyOperation.java:118)
+	at org.eclipse.jface.operation.ModalContext$ModalContextThread.run(ModalContext.java:121)
+
+Deshalb müssen sie per Hand Metriken anlegen (mit OCL)

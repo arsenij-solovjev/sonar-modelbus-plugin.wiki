@@ -76,3 +76,50 @@ The last point of discussion was, that one of our team members had the idea, tha
 - Metrino-Service hat Funktion checkModels, die keinen Rückgabewert hat. Wie soll das funktionieren? In der WSDL ist der Rückgabewert enthalten, in dem generierten Client aber nicht mehr.
 - Bei einem Model-check kommt es zu einer SVN Exception. Haben die Vermutung, dass das Model in einem Repository eingecheckt werden muss bevor es analysiert wird.
 - Lektion aus dem Meeting: Wenn die Projektleitung zwei Tage nicht auf Emails antwortet, sollen wir "nachtreten"
+
+## Meeting 11 - 07.01.2013
+- Alexander Dumont hat vorgestellt
+- hatten letzte Woche einen Hackathon
+- Metrino läuft auf eigenen Server
+- brauchen jedoch Proxy, um es zu erreichen
+- im Modelbus Repo liegen Model Dateien
+- Wir wollen testweise eine Datei einchecken
+- Kriegen allerdings immer eine fehlermeldung
+- Hätten gern den Sourcecode von modelbus, um es zu debuggen
+- Tom sagte, er kann den Fehler nicht finden, ohne den Code zu kennen
+- Schlägt vor, dass Markus am nächsten Tag (Dienstag) am Frauenhofer vorbeikommen kann
+- Alex hat auch berichtet, dass Sonar nicht unterschiedliche Sprachen auf einmal analysieren kann
+- man müsste dafür ein eigenes Macen Modul pro Sprache erzeugen
+- und das sei nicht Sinn der Aufgabe
+
+At this meeting, we presentde our results of the last hackathon on xxxxx
+We explained, that the Metrino service is running on our server on openstoryboard.org. 
+The problem is, that we want to reach the service from the outside of the network. Therefore 
+we need a proxy. 
+
+We explained that we wanted to check in a model as an .smm file. The problem is, 
+that there is a warning, which confused the group. It is not clear, if our 
+application would run without errors if this warning still remains. To examine the 
+reason for this warning, we asked the leader of the course for the source code 
+of ModelBus, so that we can debug it. For this purpose, the leader offered one student of 
+our group to visit him at Frauenhofer, so that they can examine the code together. 
+
+Additionally, we explained that it is not possible to run sonar in that way, that it can check source 
+code of different languages within one instance. For each source language, a new maven module would be 
+needed and therefore, running sonar for different source languages within one sonar instance is not possible.
+
+## Meeting 12 - 14.01.2013
+- neues Sequenzdiagramm
+- Interaktion mit Metrino und Sonar wird beschrieben
+- 2 Mails, wie man Metrino mit checkModel anfragt
+- da Problem: Werte sind nicht aktuell und Warnung wird ausgegeben, welches aussagt, dass es dort ein Problem gibt
+- smm runterladen, parsen und anzeigen - ist bereits vorhanden
+- allerdings selbes Problem wie letzte Woche --> Es läuft nicht in Sonar
+- Antwort von Sonar Mailingliste, wie man das umgehen könnte (wird ausprobiert)
+- Parsen: Muss noch gemacht werden
+- Jemand schlazu gemacht, wie man das in GUI anzeigt
+- Number of classes und Number of packages sollten erst mal funktionieren
+- Problem: Ergebnis Model schien nicht cerändert zu sein
+- Lösungsvorschlag: Man könnte Zeitstempel vergleichen
+- Metrino macht nämlich Zeitstempel rein
+- Wenn Mailingliste Lösung nicht geht, müssen wir es umgehen mit externe ausführbare Lösung

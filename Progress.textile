@@ -36,7 +36,8 @@
 |Objectoriented Analysis to Models|Mo 03.12.12|Mo 10.12.12|100%|Ferhat|
 |Understand Metrino metrcis|Mo 10.12.12|Fr 21.12.12|100%|Sebastian & Alexander|
 |Download modelbus files in a sonar plugin|Mo 10.12.12|Fr 21.12.12|100%|Markus|
-|Create basic latex documentation|Mo 17.12.12|Fr 21.12.12|100%|Ferhat|
+|Create latex documentation|Mo 17.12.12|Fr 21.12.12|100%|Ferhat|
+|Meeting Protocols to latex documentation|Mo 17.12.12|Fr 21.12.12|100%|Damla|
 |Metrino CheckModel, download and parse SMM from Repo|Mo 07.01.13|Mo 14.01.13|100%|Arsenij|
 |Sonar frontend|Mo 07.01.13|Mo 21.01.13|100%|Sebastian|
 |SAX parser for smm (due to parser generation problem)|Mo 14.01.13|So 20.01.13|100%|Damla & Ferhat|
@@ -46,7 +47,6 @@
 |Project spezific measurements in sonar|Mo 21.01.13|Mo 28.01.13|100%|Markus|
 |create ocl metrics|Mo 21.01.13|So 03.02.13|100%|Alexander|
 |Color Measurements|Mo 21.01.13|Mo 28.01.13|100%|Sebastian|
-|Documentation Latex Template|Mo 28.01.13|Mo 18.02.13|25%|Ferhat|
 |Documentation in Latex|Mo 28.01.13|Mo 18.02.13|25%|Team|
 |SMM Adapter|Mo 28.01.13|Mo 18.02.13|67%|Arsenij|
 |Load dynamic metrics in sonar|Mo 28.01.13|Mo 18.02.13|36%|Sebastian|

@@ -71,20 +71,11 @@ We checked in some models into the ModelBus repository. We explained that we sti
 Additionally, we explained that Sonar ist not designed to analyse code in different languages within one process. To be able to analyse different kind of languages, a separate module must be run for each language and therefore, cannot be done within one plugin. To analyse different languages, we must write a plugin for each language which is not the object of our plugin project.
 
 ## Meeting 12 - 14.01.2013
-- neues Sequenzdiagramm
-- Interaktion mit Metrino und Sonar wird beschrieben
-- 2 Mails, wie man Metrino mit checkModel anfragt
-- da Problem: Werte sind nicht aktuell und Warnung wird ausgegeben, welches aussagt, dass es dort ein Problem gibt
-- smm runterladen, parsen und anzeigen - ist bereits vorhanden
-- allerdings selbes Problem wie letzte Woche --> Es läuft nicht in Sonar
-- Antwort von Sonar Mailingliste, wie man das umgehen könnte (wird ausprobiert)
-- Parsen: Muss noch gemacht werden
-- Jemand schlazu gemacht, wie man das in GUI anzeigt
-- Number of classes und Number of packages sollten erst mal funktionieren
-- Problem: Ergebnis Model schien nicht cerändert zu sein
-- Lösungsvorschlag: Man könnte Zeitstempel vergleichen
-- Metrino macht nämlich Zeitstempel rein
-- Wenn Mailingliste Lösung nicht geht, müssen wir es umgehen mit externe ausführbare Lösung
+To summarize our work, we explained how our plugin works and for what it is designed for. We explained, that we checkout models from the ModelBus repository, that we send them with metric descriptions to the Metrino service and get the result file and finally, that we already have a module, which can vizualize results in sonar.
+
+The next task is to build a SMM Parser which can read the result SMM file, which we get from the Metrino service, and to store the results in data structures, which are read by sonar.
+
+The example SMM files, which we got from our supervisor, computed two metrics: the number of classes and the number of packaged of a metric. We have seen that there are more than just one result value for a metric computation. Therefore, we must know which one of them is the newest one. Our supervisor explained, that the XSD of the SMM file explains that each result can have a timestamp so that we can see easily, which one is the newest metric result.
 
 ## Meeting 13 - 21.01.2013
 Hat nicht stattgefunden. Wir haben uns bei Skype getroffen, da wir zu heute Aufgaben hatten: Zusehen, wie man Ergebnisse an SOnar GUI senden kann. XML Parser schreiben. Wir haben bei Skype darüber geredet, welche Anforderungen in welche Art erfüllt werden müssen (wie viele Metriken müssen wir abdecken?) und wie wir verschiedene Value-Werte in der Beispie-XML-Datei nterscheiden können (Timestamp)

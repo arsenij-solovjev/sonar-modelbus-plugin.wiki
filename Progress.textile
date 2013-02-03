@@ -27,6 +27,7 @@
 |Activity diagram modelbus repository|Fr 23.11.12|Mo 26.11.12|100%|Damla|
 |SOAP Client Metrino|Fr 23.11.12|Do 06.12.12|100%|Alexander|
 |Wiki Logo and header|Mo 26.11.12|Fr 30.11.12|100%|Ferhat|
+|OCL & Documentation|Mo 26.11.12|Fr 30.11.12|100%|Ferhat|
 |Milestone definitions and description|Mo 26.11.12|Fr 30.11.12|100%|Sebastian|
 |Installation manual|Mo 03.12.12|Mo 10.12.12|100%|Sebastian|
 |Include other language plugins with modules|Mo 03.12.12|Mo 10.12.12|100%|Arsenij|

@@ -60,49 +60,15 @@ Our organizer told us, that he will send us a front-end for the Metrino service,
 
 The last point of discussion was, that one of our team members had the idea, that models can be translated into Java code, which can then be analyzed statically by Sonar. But this would break a requirement, which says that a model must be analysable, too.
 
-### In brief:
-
-* Integration of Metrino in Eclipse needs a lot of libraries
-* Communication to ModelBus not possible with consumer (until now)
-* Metrino service can not be reached in the same network (just on localhost)
-* Metrino API documentation is missing
-* inconvenient configuration of ModelBus
-* No list of dependent libraries available
-* Models may not be transformed to Java code, thus must be analyzed as models
-
 ## Meeting 10 - 17.12.2012
 During the last week, we discovered the problem that the checkout of the models from the ModelBus repository did not work. We always got an exception ``ServiceConstructionException``. In the standalone version of our plugin, the checkout worked. We explained this error to our supervisor and he explained that we must send this problem to their mailinglist. Then, we asked them a few questions about some functions of the Metrino service, whic occured during the work with it.
 
 ## Meeting 11 - 07.01.2013
-- Alexander Dumont hat vorgestellt
-- hatten letzte Woche einen Hackathon
-- Metrino läuft auf eigenen Server
-- brauchen jedoch Proxy, um es zu erreichen
-- im Modelbus Repo liegen Model Dateien
-- Wir wollen testweise eine Datei einchecken
-- Kriegen allerdings immer eine fehlermeldung
-- Hätten gern den Sourcecode von modelbus, um es zu debuggen
-- Tom sagte, er kann den Fehler nicht finden, ohne den Code zu kennen
-- Schlägt vor, dass Markus am nächsten Tag (Dienstag) am Frauenhofer vorbeikommen kann
-- Alex hat auch berichtet, dass Sonar nicht unterschiedliche Sprachen auf einmal analysieren kann
-- man müsste dafür ein eigenes Macen Modul pro Sprache erzeugen
-- und das sei nicht Sinn der Aufgabe
+We reported the current state of our plugin project. Now, the Metrino service runs on our own server on openstoryboard.org. The problem is, that we want to reach the service from the outside of the network. Therefore we need a proxy. 
 
-At this meeting, we presentde our results of the last hackathon on xxxxx
-We explained, that the Metrino service is running on our server on openstoryboard.org. 
-The problem is, that we want to reach the service from the outside of the network. Therefore 
-we need a proxy. 
+We checked in some models into the ModelBus repository. We explained that we still get some exceptions during the checkout of some models from the repository. Because of that, we asked for the sourcecode of ModelBus so that we can debug the code. The supervisor suggested, that one member of our team could visit him the next day at Frauenhofer so that they can debug our code together.
 
-We explained that we wanted to check in a model as an .smm file. The problem is, 
-that there is a warning, which confused the group. It is not clear, if our 
-application would run without errors if this warning still remains. To examine the 
-reason for this warning, we asked the leader of the course for the source code 
-of ModelBus, so that we can debug it. For this purpose, the leader offered one student of 
-our group to visit him at Frauenhofer, so that they can examine the code together. 
-
-Additionally, we explained that it is not possible to run sonar in that way, that it can check source 
-code of different languages within one instance. For each source language, a new maven module would be 
-needed and therefore, running sonar for different source languages within one sonar instance is not possible.
+Additionally, we explained that Sonar ist not designed to analyse code in different languages within one process. To be able to analyse different kind of languages, a separate module must be run for each language and therefore, cannot be done within one plugin. To analyse different languages, we must write a plugin for each language which is not the object of our plugin project.
 
 ## Meeting 12 - 14.01.2013
 - neues Sequenzdiagramm

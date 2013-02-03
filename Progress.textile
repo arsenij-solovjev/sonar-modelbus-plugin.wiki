@@ -19,9 +19,9 @@
 |Presentation Template|Mo 12.11.12|Fr 19.11.12|100%|Damla|
 |Software architecture - sequencediagram/activitydiagram|Mo 12.11.12|Fr 23.11.12|100%|Sebastian|
 |Setup Modelbus Repository Server|Mo 19.11.12|Mo 03.12.12|100%|Arsenij|
-|explore howto running sonar on a repository|Di 20.11.12|Mo 26.11.12|100%|Arsenij|
+|Explore howto running sonar on a repository|Di 20.11.12|Mo 26.11.12|100%|Arsenij|
 |Example Sonar plugin|Mo 19.11.12|Fr 23.11.12|100%|Unknown|
-|Multilanguage(different programming languages) support in sonar plugins|Fr 23.11.12|Do 29.11.12|100%|Markus|
+|Multilanguage(different programming languages) support in sonar plugins|Fr 23.11.12|Do 29.11.12|100%|Markus & Damla & Ferhat|
 |Activity diagram sonar plugin and metrino|Fr 23.11.12|Mo 26.11.12|100%|Sebastian|
 |Setup modelbus server|Fr 23.11.12|Mo 26.11.12|100%|Markus|
 |Presentation first architecture|Fr 23.11.12|Mo 26.11.12|100%|Ferhat|
@@ -35,7 +35,7 @@
 |Client without using WSDL by hand|Mo 03.12.12|Mo 10.12.12|100%|Markus|
 |Objectoriented Analysis to Models|Mo 03.12.12|Mo 10.12.12|100%|Ferhat|
 |Understand Metrino metrcis|Mo 10.12.12|Fr 21.12.12|100%|Sebastian & Alexander|
-|download modelbus files in a sonar plugin|Mo 10.12.12|Fr 21.12.12|100%|Markus|
+|Download modelbus files in a sonar plugin|Mo 10.12.12|Fr 21.12.12|100%|Markus|
 |Create basic latex documentation|Mo 17.12.12|Fr 21.12.12|100%|Ferhat|
 |Metrino CheckModel, download and parse SMM from Repo|Mo 07.01.13|Mo 14.01.13|100%|Arsenij|
 |Sonar frontend|Mo 07.01.13|Mo 21.01.13|100%|Sebastian|

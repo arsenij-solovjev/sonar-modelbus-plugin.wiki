@@ -78,7 +78,7 @@ The next task is to build a SMM Parser which can read the result SMM file, which
 The example SMM files, which we got from our supervisor, computed two metrics: the number of classes and the number of packaged of a metric. We have seen that there are more than just one result value for a metric computation. Therefore, we must know which one of them is the newest one. Our supervisor explained, that the XSD of the SMM file explains that each result can have a timestamp so that we can see easily, which one is the newest metric result.
 
 ## Meeting 13 - 21.01.2013
-Hat nicht stattgefunden. Wir haben uns bei Skype getroffen, da wir zu heute Aufgaben hatten: Zusehen, wie man Ergebnisse an SOnar GUI senden kann. XML Parser schreiben. Wir haben bei Skype darüber geredet, welche Anforderungen in welche Art erfüllt werden müssen (wie viele Metriken müssen wir abdecken?) und wie wir verschiedene Value-Werte in der Beispie-XML-Datei nterscheiden können (Timestamp)
+This week, the meeting did not take place. Our group organized a Skype meeting where we discussed the results of our tasks and what are the tasks for the following week. The vizualization of results in sonar still not works properly and we must go on with these tasks. 
 
 ## Meeting 14 - 26.01.2013
 Heute haben wir einen Hackathon.

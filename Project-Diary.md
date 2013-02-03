@@ -30,7 +30,7 @@ We presented our new requirements and the architecture. Our architecture concept
 
 ![Architecture Concept](https://dl.dropbox.com/s/x1grqpxeh6ovm97/architecture.png?dl=1)
 
-![Architecture Sequence Diagram](https://dl-web.dropbox.com/get/Modellgetriebene%20Softwareentwicklung/presentation_architecture/sonarPlugin.PNG?w=79dbb5af)
+![Architecture Sequence Diagram](https://www.dropbox.com/s/52umt6tby7w5rvt/sonarPlugin.PNG)
 
 From now on, we focus on more technical tasks.
 
@@ -88,3 +88,11 @@ At first, we integrated our SMM parser into our plugin. We changed the parser a 
 Afterwards, we work on metrics for metrino. We have got two example metrics, but we want to define some more metrics. We have written them in OCL. For a few weeks, our supervisor sent us a ModelBus eclipse project where they can create metrics within a GUI perspective. In some cases, we got an exception so that we started to write metrics in OCL by hand.
 
 Finally, we discussed about the next tasks and steps.
+
+## Meeting 15 - 28.01.2013
+We reported the current state of our project. There are still two requirements, which are not satisfied. One metric is, that we analyse more than just one language within our plugin, but in discussion with the developers of sonar, we got to know, that this is not possible within a single sonar plugin. The second requirement is the question, how many other metrics we shall create to analyse models.
+
+We thought about two ways:
+One way is to write a lot of metrics by hand and statically integrate them in our plugin. Thus, if a user wants to have additional metrics, he or she must insert them manually. Another way is to write an extension for our plugin so that the user can write some metrics and our plugin can load them dynamically. In general, sonar plugin uses metrices which are added manually. This means that if we want our plugin to be statically load the metrics, we must write them all by hand into our classes, thus we must know all metricsa user possibly want to analyse in sonar or the user have in the SMM files. We decided to write a mechanism to load dynamically metrics.
+
+Our supervisor recommended us to take all metrics, which sonar uses to analyse source code in Java. Therefore, we must examine which of the metrics in sonar we can adapt to analyse models.

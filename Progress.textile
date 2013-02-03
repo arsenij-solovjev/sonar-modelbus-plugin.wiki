@@ -16,6 +16,7 @@
 |Architecture conecept for sonar|Mo 12.11.12|Fr 16.11.12|100%|Ferhat|
 |Architecture conecept for metrino|Mo 12.11.12|Fr 16.11.12|100%|Alexander|
 |Introduction to wiki|Mo 12.11.12|Mo 19.11.12|100%|Sebastian|
+|Presentation Template|Mo 12.11.12|Fr 19.11.12|100%|Damla|
 |Software architecture - sequencediagram/activitydiagram|Mo 12.11.12|Fr 23.11.12|100%|Sebastian|
 |Setup Modelbus Repository Server|Mo 19.11.12|Mo 03.12.12|100%|Arsenij|
 |explore howto running sonar on a repository|Di 20.11.12|Mo 26.11.12|100%|Arsenij|

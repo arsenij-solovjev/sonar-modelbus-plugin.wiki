@@ -1,6 +1,8 @@
 |_.Name|_.Start|_.Latest end|_.Progress|_.Done by|
 |Explore Modelbus|Mo 05.11.12|Fr 09.11.12|100%|Team|
 |Explore Sonar|Mo 05.11.12|Fr 09.11.12|100%|Team|
+|Explore plugin developement possibilities|Mo 05.11.12|Fr 09.11.12|100%|Ferhat|
+|Explore Sonar features and developement possibilities|Mo 05.11.12|Fr 09.11.12|100%|Damla|
 |First attempt to plugin developement|Mo 05.11.12|Fr 09.11.12|100%|Markus|
 |Wiki Introduction|Mo 05.11.12|Fr 09.11.12|100%|Sebastian|
 |Modelbus connection|Mo 05.11.12|Fr 09.11.12|100%|Arsenij|

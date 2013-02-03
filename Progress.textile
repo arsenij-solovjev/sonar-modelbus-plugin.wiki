@@ -41,9 +41,9 @@
 |Meeting Protocols to latex documentation|Mo 17.12.12|Fr 21.12.12|100%|Damla|
 |Metrino CheckModel, download and parse SMM from Repo|Mo 07.01.13|Mo 14.01.13|100%|Arsenij|
 |Sonar frontend|Mo 07.01.13|Mo 21.01.13|100%|Sebastian|
-|parser for smm (sax, due to parser generation problem)|Mo 14.01.13|So 20.01.13|100%|Damla & Ferhat|
-|use emf to parse smm files|Mo 21.01.13|Mo 28.01.13|100%|Damla & Ferhat|
-|include parser into project workflow|Mo 21.01.13|Mo 28.01.13|100%|Damla & Ferhat|
+|Parser for SMM(SAX, due to parser generation problem)|Mo 14.01.13|So 20.01.13|100%|Damla & Ferhat|
+|Using of EMF to parse SMM files|Mo 21.01.13|Mo 28.01.13|100%|Damla & Ferhat|
+|Include parser into project workflow|Mo 21.01.13|Mo 28.01.13|100%|Damla & Ferhat|
 |Merge all components into one|Mo 21.01.13|Mo 28.01.13|100%|Arsenij|
 |Project spezific measurements in sonar|Mo 21.01.13|Mo 28.01.13|100%|Markus|
 |create ocl metrics|Mo 21.01.13|So 03.02.13|100%|Alexander|

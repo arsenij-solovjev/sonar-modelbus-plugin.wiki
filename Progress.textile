@@ -23,7 +23,7 @@
 |Installation of software components|Do 23.11.12|Do 23.11.12|100%|Team|
 |Example Sonar plugin|Mo 19.11.12|Fr 23.11.12|100%|Unknown|
 |Multilanguage(different programming languages) support in sonar plugins|Fr 23.11.12|Do 29.11.12|100%|Markus & Damla & Ferhat|
-|Sequence diagram for the work of sonar with Metrino and ModelBus|So 25.11.12|So 25.11.12|100%|Damla|
+|Sequence diagram for the work of sonar with Metrino and ModelBus|So 25.11.12|So 25.11.12|100%|Damla & Sebastian|
 |Setup modelbus server|Fr 23.11.12|Mo 26.11.12|100%|Markus|
 |Presentation first architecture|Fr 23.11.12|Mo 26.11.12|100%|Ferhat|
 |Activity diagram modelbus repository|Fr 23.11.12|Mo 26.11.12|100%|Damla|

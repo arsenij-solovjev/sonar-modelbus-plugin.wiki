@@ -45,7 +45,8 @@
 |Project spezific measurements in sonar|Mo 21.01.13|Mo 28.01.13|100%|Markus|
 |create ocl metrics|Mo 21.01.13|So 03.02.13|100%|Alexander|
 |Color Measurements|Mo 21.01.13|Mo 28.01.13|100%|Sebastian|
-|Documentation in latex|Mo 28.01.13|Mo 18.02.13|25%|Team|
+|Documentation Latex Template|Mo 28.01.13|Mo 18.02.13|25%|Ferhat|
+|Documentation in Latex|Mo 28.01.13|Mo 18.02.13|25%|Team|
 |SMM Adapter|Mo 28.01.13|Mo 18.02.13|67%|Arsenij|
 |Load dynamic metrics in sonar|Mo 28.01.13|Mo 18.02.13|36%|Sebastian|
 |Meeting Protocols|Mo 03.12.12|Mo 18.02.13|95%|Damla & Ferhat|

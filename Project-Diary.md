@@ -78,7 +78,7 @@ The next task is to build a SMM Parser which can read the result SMM file, which
 The example SMM files, which we got from our supervisor, computed two metrics: the number of classes and the number of packaged of a metric. We have seen that there are more than just one result value for a metric computation. Therefore, we must know which one of them is the newest one. Our supervisor explained, that the XSD of the SMM file explains that each result can have a timestamp so that we can see easily, which one is the newest metric result.
 
 ## Meeting 13 - 21.01.2013
-This week, the meeting did not take place. Our group organized a Skype meeting where we discussed the results of our tasks and what are the tasks for the following week. The vizualization of results in sonar still not works properly and we must go on with these tasks. Additionally, we updated our requirements list.
+This week, the meeting did not take place. Our group organized a Skype meeting where we discussed the results of our tasks and what are the tasks for the following week. The vizualization of results in sonar still not works properly and we must go on with these tasks. Additionally, we updated our requirements list. We discussed about the SMM parser, which was built until this day and realized, that there are some errors which must be fixed this week, because next week, we want to put all modules of the sonar plugin together.
 
 ## Meeting 14 - 26.01.2013
 Heute haben wir einen Hackathon.

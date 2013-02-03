@@ -81,24 +81,10 @@ The example SMM files, which we got from our supervisor, computed two metrics: t
 This week, the meeting did not take place. Our group organized a Skype meeting where we discussed the results of our tasks and what are the tasks for the following week. The vizualization of results in sonar still not works properly and we must go on with these tasks. Additionally, we updated our requirements list. We discussed about the SMM parser, which was built until this day and realized, that there are some errors which must be fixed this week, because next week, we want to put all modules of the sonar plugin together.
 
 ## Meeting 14 - 26.01.2013
-Heute haben wir einen Hackathon.
-- wir wollen alle einzelteile zusammenfügen
-- zuerst haben wir die SMM-Datei (Beispiel-XML) ins ModelBus Repo eingecheckt
-- nun versuchen wir, den SMM-Parser ins bestehende Projekt einzubinden
-- das Resource-Objekt schreiben wir nun so um, dass es einen InputStream verwendet
-- Grund: Aus dem Repo laden wir die Models ja runter und da wollen wir sie als InputStream verwalten
-- so können wir das ausgecheckte direkt an den Parser übertragen, statt es in einer Datei abzulegen
+Today, we have a hackathon. We have a lot of results for each little module of our plugin project and we want to put them all together.
 
-- Sebastian und Alexander erarbeiten gerade Metriken
-- Sie überlegen sich einige und schreiben dazu OCL auf (Fragen, wie genau sie gearbeitet haben)
-- Im gelieferten ModelBus Eclipse Projekt kann man über die GUI Metriken erstellen
-- Allerdings geht es nicht, es wird immer eine Exception geliefert: 
+At first, we integrated our SMM parser into our plugin. We changed the parser a little bit. We added an input stream to the `Resource` object, because by doing this we can send the checked out models directly from the main application to our parser instead of saving the checked out models in a file.
 
-java.lang.ClassCastException: org.eclipse.uml2.uml.internal.impl.ModelImpl cannot be cast to SoftwareMetricsMetamodel2.SMMModel
-	at SoftwareMetricsMetamodel2.presentation.AbstractSoftwareMetricsMetamodel2Editor$10.execute(AbstractSoftwareMetricsMetamodel2Editor.java:1352)
-	at org.eclipse.ui.actions.WorkspaceModifyOperation$1.run(WorkspaceModifyOperation.java:106)
-	at org.eclipse.core.internal.resources.Workspace.run(Workspace.java:2344)
-	at org.eclipse.ui.actions.WorkspaceModifyOperation.run(WorkspaceModifyOperation.java:118)
-	at org.eclipse.jface.operation.ModalContext$ModalContextThread.run(ModalContext.java:121)
+Afterwards, we work on metrics for metrino. We have got two example metrics, but we want to define some more metrics. We have written them in OCL. For a few weeks, our supervisor sent us a ModelBus eclipse project where they can create metrics within a GUI perspective. In some cases, we got an exception so that we started to write metrics in OCL by hand.
 
-Deshalb müssen sie per Hand Metriken anlegen (mit OCL)
+Finally, we discussed about the next tasks and steps.

@@ -30,7 +30,7 @@ We presented our new requirements and the architecture. Our architecture concept
 
 ![Architecture Concept](https://dl.dropbox.com/s/x1grqpxeh6ovm97/architecture.png?dl=1)
 
-![Architecture Sequence Diagram](https://www.dropbox.com/s/52umt6tby7w5rvt/sonarPlugin.PNG)
+![Architecture Sequence Diagram](http://s14.directupload.net/file/d/3155/5rdngoq2_png.htm)
 
 From now on, we focus on more technical tasks.
 

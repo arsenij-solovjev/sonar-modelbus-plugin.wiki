@@ -20,9 +20,10 @@
 |Software architecture - sequencediagram/activitydiagram|Mo 12.11.12|Fr 23.11.12|100%|Sebastian|
 |Setup Modelbus Repository Server|Mo 19.11.12|Mo 03.12.12|100%|Arsenij|
 |Explore howto running sonar on a repository|Di 20.11.12|Mo 26.11.12|100%|Arsenij|
+|Installation of software components|Do 23.11.12|Do 23.11.12|100%|Team|
 |Example Sonar plugin|Mo 19.11.12|Fr 23.11.12|100%|Unknown|
 |Multilanguage(different programming languages) support in sonar plugins|Fr 23.11.12|Do 29.11.12|100%|Markus & Damla & Ferhat|
-|Activity diagram sonar plugin and metrino|Fr 23.11.12|Mo 26.11.12|100%|Sebastian|
+|Sequence diagram for the work of sonar with Metrino and ModelBus|So 25.11.12|So 25.11.12|100%|Damla|
 |Setup modelbus server|Fr 23.11.12|Mo 26.11.12|100%|Markus|
 |Presentation first architecture|Fr 23.11.12|Mo 26.11.12|100%|Ferhat|
 |Activity diagram modelbus repository|Fr 23.11.12|Mo 26.11.12|100%|Damla|

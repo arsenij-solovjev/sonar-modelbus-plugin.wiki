@@ -96,3 +96,9 @@ We thought about two ways:
 One way is to write a lot of metrics by hand and statically integrate them in our plugin. Thus, if a user wants to have additional metrics, he or she must insert them manually. Another way is to write an extension for our plugin so that the user can write some metrics and our plugin can load them dynamically. In general, sonar plugin uses metrices which are added manually. This means that if we want our plugin to be statically load the metrics, we must write them all by hand into our classes, thus we must know all metricsa user possibly want to analyse in sonar or the user have in the SMM files. We decided to write a mechanism to load dynamically metrics.
 
 Our supervisor recommended us to take all metrics, which sonar uses to analyse source code in Java. Therefore, we must examine which of the metrics in sonar we can adapt to analyse models.
+
+## Meeting 16 - 4.02.2013
+The last week, we tried to find out how we can dynamically load metrics into our plugin, so that a user do not have to write them by hand. We explained how much we could find out and additionally, we presented the first version of our documentation and got some constructive criticism. 
+
+## Meeting 17 - 11.02.2013
+In the last meeting, we presented the current state and which sub-tasks are left to finish the plugin development. We explained that we still have problems to visualize the results of Metrino in Sonar and which exceptions we got. Our supervisor told us to meet him after the lecture so that we can take a look at the problem. Finally, we presented him the current version of our documentation. There are some good points, for example that the software architecture should be the main part in our documentation (but we placed it after the installation manual). 
